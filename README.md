@@ -10,8 +10,8 @@ The app itself lives elsewhere; this repository holds only the site.
 
 Published at https://dabaflow.dev by GitHub Pages. The copy is a proposal still to be reviewed:
 until then the page is marked `noindex` and has no canonical address, share image or sitemap. The
-app is not online yet (it will answer at `app.dabaflow.dev`), so the "open the editor" buttons open
-a "coming soon" notice.
+app answers at `app.dabaflow.dev` and the "open the editor" buttons open it in a new tab: the
+repository variables `APP_URL` and `API_URL` are set.
 
 ## Build and check
 
@@ -42,7 +42,7 @@ local app; `DABAFLOW_API_URL` is the address of its API (default `http://localho
 
 | Where | Name | What |
 |---|---|---|
-| `site/assets/site.js` | `APP_URL` | Public address of the app (`https://app.dabaflow.dev` once it is online). Empty: the "open the editor" buttons open a "coming soon" notice instead of the app. On `localhost` they open the development app on port 4320 |
+| `site/assets/site.js` | `APP_URL` | Public address of the app (`https://app.dabaflow.dev`). Empty: the "open the editor" buttons open a "coming soon" notice instead of the app. On `localhost` they open the development app on port 4320 |
 | `site/assets/site.js` | `API_URL` | Public address of the app's API (`https://app.dabaflow.dev/api`). The launch offer is read from its `/promo` and shown only while the app says the offer is on; every figure is the app's. Empty: no offer on the page. On `localhost` the page asks the development API on port 4322 |
 
 Dabaflow has no public access: the buttons lead to the app's sign-in page, and who has no account
