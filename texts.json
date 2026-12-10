@@ -2,6 +2,8 @@
   "it": {
     "title": "{name} — Scrivi le tabelle: diagramma e SQL escono dal testo",
     "description": "Diagrammi di database dal testo: scrivi tabelle, campi, relazioni e viste e ottieni il diagramma entità-relazioni, il dizionario dei dati e l’SQL per PostgreSQL, MySQL, SQL Server e SQLite.",
+    "about": "{name} è uno strumento web per progettare database dal testo: si scrivono tabelle, campi, relazioni e viste una riga per volta e dal testo escono il diagramma entità-relazioni, il dizionario dei dati, l’SQL che crea lo schema e quello di migrazione per PostgreSQL, MySQL e MariaDB, SQL Server e SQLite.",
+    "og_alt": "{name}: lo schema di un database scritto come testo e il diagramma entità-relazioni che ne esce",
     "nav_label": "Sezioni",
     "nav_offer": "Offerta",
     "nav_how": "Come funziona",
@@ -169,6 +171,8 @@
   "en": {
     "title": "{name} — Write the tables: diagram and SQL come from the text",
     "description": "Database diagrams from text: write tables, fields, relationships and views and get the entity-relationship diagram, the data dictionary and the SQL for PostgreSQL, MySQL, SQL Server and SQLite.",
+    "about": "{name} is a web tool for designing databases from text: you write tables, fields, relationships and views one line at a time and the text gives the entity-relationship diagram, the data dictionary, the SQL that creates the schema and the migration SQL for PostgreSQL, MySQL and MariaDB, SQL Server and SQLite.",
+    "og_alt": "{name}: a database schema written as text and the entity-relationship diagram that comes out of it",
     "nav_label": "Sections",
     "nav_offer": "Offer",
     "nav_how": "How it works",

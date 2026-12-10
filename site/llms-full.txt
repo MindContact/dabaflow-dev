@@ -1,0 +1,181 @@
+# Dabaflow
+
+> Dabaflow è uno strumento web per progettare database dal testo: si scrivono tabelle, campi, relazioni e viste una riga per volta e dal testo escono il diagramma entità-relazioni, il dizionario dei dati, l’SQL che crea lo schema e quello di migrazione per PostgreSQL, MySQL e MariaDB, SQL Server e SQLite.
+
+Dabaflow is a web tool for designing databases from text: you write tables, fields, relationships and views one line at a time and the text gives the entity-relationship diagram, the data dictionary, the SQL that creates the schema and the migration SQL for PostgreSQL, MySQL and MariaDB, SQL Server and SQLite.
+
+Gli avvisi di Dabaflow sono indicativi e l’SQL generato va letto e provato prima di eseguirlo su un database, soprattutto se contiene dati: Dabaflow non sostituisce la progettazione della base di dati né la verifica delle migrazioni.
+
+## Dal testo al database in tre mosse
+
+1. Scrivi: Il nome della tabella, una riga di trattini, un campo per riga: «Email varchar(200) UNIQUE». Le relazioni si scrivono sul campo: «>- Customer.CustomerID».
+2. Controlla: Gli avvisi ti seguono mentre scrivi: tabelle e campi che non esistono, tipi che non combaciano, chiavi esterne che non puntano a una chiave.
+3. Consegna: SQL per il tuo database, diagramma in SVG, PNG o PDF, dizionario dei dati in CSV, un collegamento in sola lettura per chi deve solo guardare.
+
+## Fatto per chi lo schema lo tiene in un file
+
+### Scrivi
+
+- Parole che conosci già: PK, FK, NULL, UNIQUE, INDEX, default.
+- Aiuto in linea, suggerimenti e menu comandi sempre a portata di tastiera.
+- Le viste fanno parte dello schema: dici da quali campi prendono le colonne, o scrivi la query.
+- Chiavi composte, lati facoltativi, tabelle che puntano a sé stesse.
+- Note, condizioni e liste di valori sui campi; cosa succede alle righe collegate quando ne cancelli una.
+- Regole di casa controllate mentre scrivi: stile dei nomi, indice su ogni chiave esterna, campi che ogni tabella deve avere.
+
+### Disegna
+
+- Il diagramma nasce dal testo: non può restare indietro.
+- Trascini una tabella e la posizione finisce nel testo, con il resto.
+- Clicchi un campo o una linea e torni alla sua riga.
+- Tema chiaro e scuro, zoom, esportazione in SVG, PNG e PDF.
+- Gruppi e colori con legenda; disegno con le sole chiavi o i soli nomi quando lo schema è grande.
+
+### Genera
+
+- SQL per PostgreSQL, MySQL e MariaDB, SQL Server e SQLite.
+- Chiavi primarie, vincoli di unicità, indici anche su più campi o parziali, chiavi esterne e viste.
+- L’SQL generato è provato su database veri, non solo letto.
+- Dizionario dei dati in CSV, tabella per tabella.
+- SQL di migrazione: porta il database da una versione salvata al testo che hai davanti.
+- Lo stesso schema come Prisma, Entity Framework Core, DBML, Mermaid o Markdown, e righe di esempio per provarlo.
+
+### Importa
+
+- Incolli le CREATE TABLE di un database che esiste e ne ottieni il testo.
+- Legge i dump di PostgreSQL, MySQL, SQL Server e SQLite, viste comprese.
+- Quello che il linguaggio non sa dire te lo elenca, invece di perderlo.
+- Chi scrive già così i suoi schemi può continuare: la sintassi dei campi è quella che conosce.
+
+### Organizza
+
+- Schemi salvati in cartelle, con stato, note e ricerca.
+- Versioni a ogni salvataggio, da confrontare e riprendere.
+- Modelli da cui partire e blocchi di tabelle da riusare.
+- Uno spazio di lavoro condiviso con i colleghi, con ruoli diversi.
+- Una cartella di esempi realistici da cui partire: e-commerce, CRM, fatturazione, helpdesk, prenotazioni.
+
+## Lo strumento disegna. Lo schema è tuo.
+
+Gli avvisi di Dabaflow sono indicativi e l’SQL generato va letto e provato prima di eseguirlo su un database, soprattutto se contiene dati: Dabaflow non sostituisce la progettazione della base di dati né la verifica delle migrazioni.
+
+## Domande frequenti
+
+### Che cos’è Dabaflow?
+
+Dabaflow è uno strumento che disegna diagrammi di database dal testo. Descrivi tabelle, campi, relazioni e viste e dal testo escono il diagramma entità-relazioni, il dizionario dei dati e l’SQL che crea lo schema.
+
+### Per chi è pensato?
+
+Per sviluppatori, analisti e chi progetta basi di dati e vuole tenere lo schema in un file di testo, sotto controllo di versione, invece che in un disegno.
+
+### Per quali database genera l’SQL?
+
+PostgreSQL, MySQL e MariaDB, SQL Server e SQLite. I tipi scritti in forma breve diventano quelli del database scelto; gli altri sono copiati come li scrivi.
+
+### Posso partire da un database che esiste già?
+
+Sì. Incolli le istruzioni che lo creano (CREATE TABLE, ALTER TABLE, CREATE INDEX, CREATE VIEW) e ottieni il testo dello schema, da sistemare e disegnare.
+
+### Le viste sono supportate?
+
+Sì. Una vista è scritta come una tabella: ogni colonna dice da quale campo viene, oppure scrivi tu la query. Nel diagramma è collegata alle tabelle che legge e nell’SQL diventa CREATE VIEW.
+
+### Devo installare qualcosa?
+
+No. Si usa dal browser, su computer e tablet; chi vuole la installa come app.
+
+### Come aggiorno un database che esiste già?
+
+Salvi lo schema, lo modifichi e chiedi la migrazione: ottieni l’SQL che porta il database dalla versione salvata al testo attuale, per PostgreSQL, MySQL e MariaDB, SQL Server e SQLite. Una tabella o un campo che cambiano nome vengono eliminati e ricreati: se contengono dati, rinominali a mano nell’SQL.
+
+### Dove finisce il testo che scrivo?
+
+Nel tuo browser finché non salvi. Gli schemi salvati stanno nello spazio di lavoro del tuo account, con cartelle e versioni.
+
+## From text to database in three moves
+
+1. Write: The name of the table, a line of dashes, one field per line: "Email varchar(200) UNIQUE". Relationships are written on the field: ">- Customer.CustomerID".
+2. Check: Notices follow you as you write: tables and fields that do not exist, types that do not match, foreign keys that do not point to a key.
+3. Deliver: SQL for your database, the diagram as SVG, PNG or PDF, the data dictionary as CSV, a read-only link for who only has to look.
+
+## Made for who keeps the schema in a file
+
+### Write
+
+- Words you already know: PK, FK, NULL, UNIQUE, INDEX, default.
+- Inline help, suggestions and a command menu always at your fingertips.
+- Views are part of the schema: say which fields their columns come from, or write the query.
+- Composite keys, optional sides, tables that point to themselves.
+- Notes, conditions and lists of values on fields; what happens to the rows tied to one you delete.
+- House rules checked as you write: how names are written, an index on every foreign key, the fields every table must have.
+
+### Draw
+
+- The diagram is born from the text: it cannot fall behind.
+- Drag a table and its place goes into the text, with the rest.
+- Click a field or a line and you are back on its line.
+- Light and dark theme, zoom, export as SVG, PNG and PDF.
+- Groups and colours with a legend; a drawing of keys only or names only when the schema is large.
+
+### Generate
+
+- SQL for PostgreSQL, MySQL and MariaDB, SQL Server and SQLite.
+- Primary keys, unique constraints, indexes over several fields or some rows only, foreign keys and views.
+- The generated SQL is tried on real databases, not just read.
+- The data dictionary as CSV, table by table.
+- Migration SQL: it takes the database from a saved version to the text in front of you.
+- The same schema as Prisma, Entity Framework Core, DBML, Mermaid or Markdown, and sample rows to try it with.
+
+### Import
+
+- Paste the CREATE TABLEs of a database that exists and get its text.
+- It reads dumps of PostgreSQL, MySQL, SQL Server and SQLite, views included.
+- What the language cannot say is listed for you, not lost.
+- Who already writes schemas this way can go on: the field syntax is the one they know.
+
+### Organise
+
+- Saved diagrams in folders, with state, notes and search.
+- A version at every save, to compare and to take back.
+- Templates to start from and blocks of tables to reuse.
+- A workspace shared with colleagues, with different roles.
+- A folder of realistic examples to start from: e-commerce, CRM, invoicing, helpdesk, bookings.
+
+## The tool draws. The schema is yours.
+
+The notices of Dabaflow are indicative and the generated SQL is to be read and tried before it is run on a database, above all one that holds data: Dabaflow replaces neither the design of the database nor the verification of migrations.
+
+## Frequently asked questions
+
+### What is Dabaflow?
+
+Dabaflow is a tool that draws database diagrams from text. You describe tables, fields, relationships and views and from the text come the entity-relationship diagram, the data dictionary and the SQL that creates the schema.
+
+### Who is it for?
+
+For developers, analysts and database designers who want to keep the schema in a text file, under version control, rather than in a drawing.
+
+### Which databases does it write SQL for?
+
+PostgreSQL, MySQL and MariaDB, SQL Server and SQLite. Types written in their short form become those of the chosen database; the others are copied as you write them.
+
+### Can I start from a database that already exists?
+
+Yes. Paste the statements that create it (CREATE TABLE, ALTER TABLE, CREATE INDEX, CREATE VIEW) and you get the text of the schema, to tidy up and draw.
+
+### Are views supported?
+
+Yes. A view is written like a table: each column says which field it comes from, or you write the query yourself. In the diagram it is tied to the tables it reads and in the SQL it becomes CREATE VIEW.
+
+### Do I have to install anything?
+
+No. It runs in the browser, on computers and tablets; who wants to can install it as an app.
+
+### How do I update a database that already exists?
+
+Save the diagram, change it and ask for the migration: you get the SQL that takes the database from the saved version to the present text, for PostgreSQL, MySQL and MariaDB, SQL Server and SQLite. A table or a field that changes name is dropped and made again: if it holds data, rename it by hand in the SQL.
+
+### Where does the text I write go?
+
+It stays in your browser until you save. Saved diagrams are in the workspace of your account, with folders and versions.

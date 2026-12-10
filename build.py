@@ -8,8 +8,9 @@ Usage: python3 build.py [-d]
       The app draws only for who is signed in: DABAFLOW_EMAIL and
       DABAFLOW_PASSWORD are a development account of that app
 
-Writes site/index.html (Italian) and site/en/index.html (English). Both are
-generated: edit page.html or texts.json and run this again, never the output.
+Writes site/index.html (Italian), site/en/index.html (English), robots.txt,
+sitemap.xml, llms.txt and llms-full.txt. All are generated: edit page.html or
+texts.json and run this again, never the output.
 Needs only the Python standard library.
 """
 
@@ -35,6 +36,98 @@ ICONS = {
     "send": "M4 12 20 4l-5 16-3.5-6.5zM11.5 13.5 20 4",
     "folder": "M3 7h6l2 2h10v10H3zM3 11h18",
 }
+
+# Where the site is published: every absolute address (canonical, share image, sitemap, llms.txt) starts here.
+SITE_URL = "https://dabaflow.dev"
+PAGES = {"it": f"{SITE_URL}/", "en": f"{SITE_URL}/en/"}
+LOCALES = {"it": "it_IT", "en": "en_GB"}
+# The day the promo video in site/assets was made, and how long it lasts: search engines ask for both.
+VIDEO_DATE = "2026-12-10"
+VIDEO_DURATION = "PT41S"
+OWNER = {"@type": "Organization", "@id": "https://mindcontact.net/#organization", "name": "MindContact", "url": "https://mindcontact.net/"}
+
+
+def plain(text: str) -> str:
+    """Copy without its markup, for the places that take text only."""
+    return html.unescape(re.sub(r"<[^>]+>", "", text))
+
+
+def schema(lang: str, texts: dict) -> str:
+    """What the page is about, for search engines and assistants: no prices and no ratings, there are none."""
+    url = PAGES[lang]
+    graph = [
+        OWNER,
+        {"@type": "WebSite", "@id": f"{SITE_URL}/#website", "url": f"{SITE_URL}/", "name": NAME, "inLanguage": ["it", "en"], "publisher": {"@id": OWNER["@id"]}},
+        {
+            "@type": "SoftwareApplication",
+            "@id": f"{SITE_URL}/#software",
+            "name": NAME,
+            "url": url,
+            "description": texts["about"],
+            "applicationCategory": "DeveloperApplication",
+            "applicationSubCategory": "Database design",
+            "operatingSystem": "Web",
+            "inLanguage": ["it", "en"],
+            "image": f"{SITE_URL}/assets/og-{lang}.png",
+            "featureList": [plain(item) for _, _, items in texts["groups"] for item in items],
+            "publisher": {"@id": OWNER["@id"]},
+        },
+        {
+            "@type": "VideoObject",
+            "@id": f"{url}#video",
+            "name": texts["video_label"],
+            "description": texts["video_sub"],
+            "thumbnailUrl": f"{SITE_URL}/assets/video-poster.jpg",
+            "contentUrl": f"{SITE_URL}/assets/dabaflow-promo.mp4",
+            "uploadDate": VIDEO_DATE,
+            "duration": VIDEO_DURATION,
+            "inLanguage": "it",
+        },
+        {
+            "@type": "FAQPage",
+            "@id": f"{url}#faq",
+            "inLanguage": lang,
+            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in texts["faq"]],
+        },
+    ]
+    # "</" must not close the script element the data sits in.
+    return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False).replace("</", "<\\/")
+
+
+def llms(texts: dict, full: bool) -> str:
+    """llms.txt (https://llmstxt.org): what the product is, in plain text; the full one carries the whole page."""
+    it, en = texts["it"], texts["en"]
+    out = [f"# {NAME}", "", f"> {it['about']}", "", en["about"], "", plain(it["caution"]), ""]
+    if full:
+        for t in (it, en):
+            out += [f"## {plain(t['how_h2'])}", ""] + [f"{i}. {plain(a)}: {plain(b)}" for i, (a, b) in enumerate(t["steps"], 1)] + [""]
+            out += [f"## {plain(t['features_h2'])}", ""]
+            for _, title, items in t["groups"]:
+                out += [f"### {plain(title)}", ""] + [f"- {plain(item)}" for item in items] + [""]
+            out += [f"## {plain(t['sign_h2'])}", "", plain(t["caution"]), ""]
+            out += [f"## {t['faq_h2']}", ""]
+            for q, a in t["faq"]:
+                out += [f"### {q}", "", a, ""]
+    else:
+        out += ["## Pagine", "", f"- [{NAME}]({PAGES['it']}): {it['description']}", f"- [{NAME}, English]({PAGES['en']}): {en['description']}", ""]
+        out += ["## Domande frequenti", ""] + [f"- {q} {a}" for q, a in it["faq"]] + [""]
+        out += ["## Optional", "", f"- [Testo completo della pagina, in italiano e in inglese]({SITE_URL}/llms-full.txt)", ""]
+    return "\n".join(out)
+
+
+def sitemap() -> str:
+    links = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{code}" href="{PAGES[lang]}"/>' for code, lang in (("it", "it"), ("en", "en"), ("x-default", "it")))
+    urls = "".join(f"\n  <url>\n    <loc>{url}</loc>{links}\n  </url>" for url in PAGES.values())
+    return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">{urls}\n</urlset>\n'
+
+
+ROBOTS = f"""# Every page of this site is public and may be crawled, by search engines and
+# by AI assistants alike. Index for assistants: {SITE_URL}/llms.txt
+User-agent: *
+Allow: /
+
+Sitemap: {SITE_URL}/sitemap.xml
+"""
 
 KEYWORDS = "PK|FK|NULL|UNIQUE|INDEX|AUTOINCREMENT|IDENTITY"
 TOKEN = re.compile(r'(#.*$)|("[^"]*")|(\S+)')
@@ -106,8 +199,14 @@ def render(template: str, lang: str, texts: dict) -> str:
     # The headline is the first claim; the page script rotates the others in.
     values["h1"] = texts["claims"][0]
     values["claims"] = html.escape(json.dumps(texts["claims"], ensure_ascii=False))
+    other = "en" if lang == "it" else "it"
+    values["url"], values["url_it"], values["url_en"] = PAGES[lang], PAGES["it"], PAGES["en"]
+    values["og_locale"], values["og_locale_other"] = LOCALES[lang], LOCALES[other]
+    values["og_title"] = html.escape(plain(texts["claims"][0]))
+    values["og_image"] = f"{SITE_URL}/assets/og-{lang}.png"
+    values["schema"] = schema(lang, texts)
     values["faq"] = "\n".join(f"          <details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q, a in texts["faq"])
-    for key in ("eyebrow", "description", "demo_alt", "video_label"):
+    for key in ("eyebrow", "description", "demo_alt", "og_alt", "video_label"):
         values[key] = html.escape(texts[key])
     width, height = image_size(SITE / "assets" / "diagram.svg")
     values["demo_width"], values["demo_height"] = str(width), str(height)
@@ -154,6 +253,10 @@ def main() -> None:
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(render(template, lang, texts[lang]), encoding="utf-8")
         print(f"wrote {target.relative_to(HERE)}")
+    named_texts = {lang: {key: named(value) for key, value in texts[lang].items()} for lang in texts}
+    for name, content in (("robots.txt", ROBOTS), ("sitemap.xml", sitemap()), ("llms.txt", llms(named_texts, False)), ("llms-full.txt", llms(named_texts, True))):
+        (SITE / name).write_text(content, encoding="utf-8")
+        print(f"wrote site/{name}")
 
 
 if __name__ == "__main__":

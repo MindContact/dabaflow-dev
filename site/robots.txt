@@ -1,0 +1,6 @@
+# Every page of this site is public and may be crawled, by search engines and
+# by AI assistants alike. Index for assistants: https://dabaflow.dev/llms.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://dabaflow.dev/sitemap.xml

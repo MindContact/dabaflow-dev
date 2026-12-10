@@ -1,0 +1,27 @@
+# Dabaflow
+
+> Dabaflow è uno strumento web per progettare database dal testo: si scrivono tabelle, campi, relazioni e viste una riga per volta e dal testo escono il diagramma entità-relazioni, il dizionario dei dati, l’SQL che crea lo schema e quello di migrazione per PostgreSQL, MySQL e MariaDB, SQL Server e SQLite.
+
+Dabaflow is a web tool for designing databases from text: you write tables, fields, relationships and views one line at a time and the text gives the entity-relationship diagram, the data dictionary, the SQL that creates the schema and the migration SQL for PostgreSQL, MySQL and MariaDB, SQL Server and SQLite.
+
+Gli avvisi di Dabaflow sono indicativi e l’SQL generato va letto e provato prima di eseguirlo su un database, soprattutto se contiene dati: Dabaflow non sostituisce la progettazione della base di dati né la verifica delle migrazioni.
+
+## Pagine
+
+- [Dabaflow](https://dabaflow.dev/): Diagrammi di database dal testo: scrivi tabelle, campi, relazioni e viste e ottieni il diagramma entità-relazioni, il dizionario dei dati e l’SQL per PostgreSQL, MySQL, SQL Server e SQLite.
+- [Dabaflow, English](https://dabaflow.dev/en/): Database diagrams from text: write tables, fields, relationships and views and get the entity-relationship diagram, the data dictionary and the SQL for PostgreSQL, MySQL, SQL Server and SQLite.
+
+## Domande frequenti
+
+- Che cos’è Dabaflow? Dabaflow è uno strumento che disegna diagrammi di database dal testo. Descrivi tabelle, campi, relazioni e viste e dal testo escono il diagramma entità-relazioni, il dizionario dei dati e l’SQL che crea lo schema.
+- Per chi è pensato? Per sviluppatori, analisti e chi progetta basi di dati e vuole tenere lo schema in un file di testo, sotto controllo di versione, invece che in un disegno.
+- Per quali database genera l’SQL? PostgreSQL, MySQL e MariaDB, SQL Server e SQLite. I tipi scritti in forma breve diventano quelli del database scelto; gli altri sono copiati come li scrivi.
+- Posso partire da un database che esiste già? Sì. Incolli le istruzioni che lo creano (CREATE TABLE, ALTER TABLE, CREATE INDEX, CREATE VIEW) e ottieni il testo dello schema, da sistemare e disegnare.
+- Le viste sono supportate? Sì. Una vista è scritta come una tabella: ogni colonna dice da quale campo viene, oppure scrivi tu la query. Nel diagramma è collegata alle tabelle che legge e nell’SQL diventa CREATE VIEW.
+- Devo installare qualcosa? No. Si usa dal browser, su computer e tablet; chi vuole la installa come app.
+- Come aggiorno un database che esiste già? Salvi lo schema, lo modifichi e chiedi la migrazione: ottieni l’SQL che porta il database dalla versione salvata al testo attuale, per PostgreSQL, MySQL e MariaDB, SQL Server e SQLite. Una tabella o un campo che cambiano nome vengono eliminati e ricreati: se contengono dati, rinominali a mano nell’SQL.
+- Dove finisce il testo che scrivo? Nel tuo browser finché non salvi. Gli schemi salvati stanno nello spazio di lavoro del tuo account, con cartelle e versioni.
+
+## Optional
+
+- [Testo completo della pagina, in italiano e in inglese](https://dabaflow.dev/llms-full.txt)
