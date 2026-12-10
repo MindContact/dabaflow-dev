@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Relwire — Write the tables: diagram and SQL come from the text</title>
+  <meta name="description" content="Database diagrams from text: write tables, fields, relationships and views and get the entity-relationship diagram, the data dictionary and the SQL for PostgreSQL, MySQL, SQL Server and SQLite.">
+  <!-- Not for search engines until the product has its name and its address. -->
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1017" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script>
+    // Before first paint, so a saved theme never flashes the other one.
+    try {
+      var theme = localStorage.getItem('relwire.theme');
+      if (theme !== 'dark' && theme !== 'light') {
+        theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.dataset.theme = theme;
+    } catch (e) {}
+  </script>
+  <script src="https://forms.mindcontact.net/v1/widget.js" defer></script>
+  <script src="../assets/site.js" type="module"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="Relwire">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+          <rect width="32" height="32" rx="7" />
+          <path d="M14 11h2.5v10H19" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          <rect class="mark" x="5" y="6" width="9" height="10" rx="1.5" fill="none" stroke-width="2.2" />
+          <rect class="mark" x="19" y="16" width="9" height="10" rx="1.5" fill="none" stroke-width="2.2" />
+        </svg>
+        Relwire
+      </a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#offer" data-offer hidden>Offer</a>
+        <a href="#video">Video</a>
+        <a href="#how">How it works</a>
+        <a href="#features">Features</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="lang"><a href="../" hreflang="it" lang="it">IT</a><strong>EN</strong></p>
+      <button type="button" class="icon-button" id="theme-toggle" data-to-dark="Switch to dark theme" data-to-light="Switch to light theme">
+        <span class="moon" aria-hidden="true">☾</span><span class="sun" aria-hidden="true">☀</span>
+      </button>
+      <a class="button small" href="#contact" data-app-link>Open the editor</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div class="wrap">
+        <p class="eyebrow">CustomerID int &gt;- Customer.CustomerID</p>
+        <h1 id="claim" data-claims="[&quot;Write the tables. &lt;em&gt;The diagram draws itself.&lt;/em&gt;&quot;, &quot;The schema, &lt;em&gt;one field per line.&lt;/em&gt;&quot;, &quot;From text &lt;em&gt;to the SQL that creates it.&lt;/em&gt;&quot;, &quot;Less mouse, &lt;em&gt;more schema.&lt;/em&gt;&quot;]">Write the tables. <em>The diagram draws itself.</em></h1>
+        <p class="lead">Relwire draws database diagrams from text. Write tables, fields, relationships and views: the diagram, the data dictionary and the SQL come from the text, always in step.</p>
+        <p class="actions">
+          <a class="button" href="#contact" data-app-link>Open the editor</a>
+          <a class="button ghost" href="#contact">Write to me</a>
+        </p>
+
+        <div class="demo">
+          <div class="card">
+            <p class="card-head"><i></i><i></i><i></i><span>shop.txt</span></p>
+            <pre class="code"><span class="t">Customer</span> <span class="k">as</span> <span class="t">c</span>
+<span class="c">-</span>
+CustomerID <span class="k">PK</span> <span class="s">int</span> <span class="k">AUTOINCREMENT</span>
+Name <span class="s">string</span> <span class="k">INDEX</span>
+Email <span class="s">varchar(200)</span> <span class="k">UNIQUE</span>
+
+<span class="t">Order</span> <span class="k">as</span> <span class="t">o</span>
+<span class="c">-</span>
+OrderID <span class="k">PK</span> <span class="s">int</span> <span class="k">AUTOINCREMENT</span>
+CustomerID <span class="s">int</span> <span class="n">&gt;-</span> <span class="k">c.CustomerID</span>
+Total <span class="s">money</span>
+Placed <span class="s">datetime</span>
+
+<span class="t">OrderNote</span>
+<span class="c">-</span>
+OrderID <span class="s">int</span> <span class="n">&gt;-</span> <span class="k">o.OrderID</span>
+Text <span class="s">text</span>
+
+<span class="k">view</span> <span class="t">CustomerOrders</span>
+<span class="c">-</span>
+Customer <span class="n">&lt;-</span> <span class="k">c.Name</span>
+OrderID <span class="n">&lt;-</span> <span class="k">o.OrderID</span>
+Total <span class="n">&lt;-</span> <span class="k">o.Total</span>
+</pre>
+          </div>
+          <div class="card">
+            <p class="card-head"><i></i><i></i><i></i><span>diagram</span></p>
+            <div class="sheet">
+              <img src="../assets/diagram.svg" width="952" height="296" alt="Entity-relationship diagram of three tables and a view, generated from the text beside it">
+            </div>
+            <p class="notice"><code>line 14</code>OrderNote has no primary key.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Shown by the page script only while the app says the offer is on: every figure comes from there.
+         One card at a time: the founders while seats are left, the invitations after. -->
+    <section id="offer" data-offer hidden>
+      <div class="wrap">
+        <h2>Launch offer</h2>
+        <p class="sub">For who joins now, while Relwire grows.</p>
+        <div class="offer">
+          <article class="offer-card founders" data-offer-part="founders" hidden>
+            <p class="offer-tag">Founders</p>
+            <h3 data-offer-text="{freeMonths} months free, then {discountPercent}% off for good"></h3>
+            <p data-offer-text="For the first {seats} who confirm their account: unlimited diagrams and every feature."></p>
+            <div class="seats">
+              <div class="seats-bar" aria-hidden="true"><i data-offer-bar></i></div>
+              <p data-offer-text="{left} of {seats} seats left"></p>
+            </div>
+            <p class="actions"><a class="button" href="#contact" data-app-link data-app-path="signup">Take your seat</a></p>
+          </article>
+          <article class="offer-card" data-offer-part="referral" hidden>
+            <p class="offer-tag">Bring a colleague</p>
+            <h3 data-offer-text="{months} months free each"></h3>
+            <p data-offer-text="When you sign up you get a link to pass on to colleagues. For each one who confirms an account, {months} more months for you and for them, up to {maxMonths} months."></p>
+          </article>
+        </div>
+        <!-- About the months earned by inviting: said only once invitations have started. -->
+        <p class="caution" data-offer-if="active" hidden>The free months count from when the service becomes a paid one.</p>
+      </div>
+    </section>
+
+    <section id="video">
+      <div class="wrap">
+        <h2>Watch it in forty seconds</h2>
+        <p class="sub">The schema of a shop written line by line: the diagram growing, a table dragged, the data dictionary and the SQL for three databases. Captions in Italian.</p>
+        <!-- Nothing is downloaded until the visitor presses play. -->
+        <video class="promo" controls playsinline preload="none" width="1920" height="1080" poster="../assets/video-poster.jpg" aria-label="Video: Relwire in forty seconds">
+          <source src="../assets/relwire-promo.mp4" type="video/mp4">
+        </video>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <h2>From text to database in three moves</h2>
+        <p class="sub">No boxes to drag to get started, no lines to straighten.</p>
+        <ol class="steps">
+          <li><b>1</b><h3>Write</h3><p>The name of the table, a line of dashes, one field per line: "Email varchar(200) UNIQUE". Relationships are written on the field: ">- Customer.CustomerID".</p></li>
+          <li><b>2</b><h3>Check</h3><p>Notices follow you as you write: tables and fields that do not exist, types that do not match, foreign keys that do not point to a key.</p></li>
+          <li><b>3</b><h3>Deliver</h3><p>SQL for your database, the diagram as SVG, PNG or PDF, the data dictionary as CSV, a read-only link for who only has to look.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <h2>Made for who keeps the schema in a file</h2>
+        <p class="sub">The text is the only thing to save: it lives in a repository, is compared line by line, is read again a year later.</p>
+        <ul class="groups">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M8 18h12"/></svg><h3>Write</h3><ul><li>Words you already know: PK, FK, NULL, UNIQUE, INDEX, default.</li><li>Inline help, suggestions and a command menu always at your fingertips.</li><li>Views are part of the schema: say which fields their columns come from, or write the query.</li><li>Composite keys, optional sides, tables that point to themselves.</li></ul></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v6M5 21v-6h14v6M12 9v6"/></svg><h3>Draw</h3><ul><li>The diagram is born from the text: it cannot fall behind.</li><li>Drag a table and its place goes into the text, with the rest.</li><li>Click a field or a line and you are back on its line.</li><li>Light and dark theme, zoom, export as SVG, PNG and PDF.</li></ul></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7zM14 3v4h4M10 12h5M10 16h5"/></svg><h3>Generate</h3><ul><li>SQL for PostgreSQL, MySQL and MariaDB, SQL Server and SQLite.</li><li>Primary keys, unique constraints, indexes, foreign keys and views.</li><li>The generated SQL is tried on real databases, not just read.</li><li>The data dictionary as CSV, table by table.</li></ul></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12 20 4l-5 16-3.5-6.5zM11.5 13.5 20 4"/></svg><h3>Import</h3><ul><li>Paste the CREATE TABLEs of a database that exists and get its text.</li><li>It reads dumps of PostgreSQL, MySQL, SQL Server and SQLite, views included.</li><li>What the language cannot say is listed for you, not lost.</li><li>Who already writes schemas this way can go on: the field syntax is the one they know.</li></ul></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h6l2 2h10v10H3zM3 11h18"/></svg><h3>Organise</h3><ul><li>Saved diagrams in folders, with state, notes and search.</li><li>A version at every save, to compare and to take back.</li><li>Templates to start from and blocks of tables to reuse.</li><li>A workspace shared with colleagues, with different roles.</li></ul></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="sign">
+      <div class="wrap">
+        <h2>The tool draws. The schema is yours.</h2>
+        <p class="caution">The notices of Relwire are indicative and the generated SQL is to be read and tried before it is run on a database, above all one that holds data: Relwire replaces neither the design of the database nor the verification of migrations.</p>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <h2>Frequently asked questions</h2>
+        <div class="faq">
+          <details><summary>What is Relwire?</summary><p>Relwire is a tool that draws database diagrams from text. You describe tables, fields, relationships and views and from the text come the entity-relationship diagram, the data dictionary and the SQL that creates the schema.</p></details>
+          <details><summary>Who is it for?</summary><p>For developers, analysts and database designers who want to keep the schema in a text file, under version control, rather than in a drawing.</p></details>
+          <details><summary>Which databases does it write SQL for?</summary><p>PostgreSQL, MySQL and MariaDB, SQL Server and SQLite. Types written in their short form become those of the chosen database; the others are copied as you write them.</p></details>
+          <details><summary>Can I start from a database that already exists?</summary><p>Yes. Paste the statements that create it (CREATE TABLE, ALTER TABLE, CREATE INDEX, CREATE VIEW) and you get the text of the schema, to tidy up and draw.</p></details>
+          <details><summary>Are views supported?</summary><p>Yes. A view is written like a table: each column says which field it comes from, or you write the query yourself. In the diagram it is tied to the tables it reads and in the SQL it becomes CREATE VIEW.</p></details>
+          <details><summary>Do I have to install anything?</summary><p>No. It runs in the browser, on computers and tablets.</p></details>
+          <details><summary>Where does the text I write go?</summary><p>It stays in your browser until you save. Saved diagrams are in the workspace of your account, with folders and versions.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>Want to use it on your next schema?</h2>
+        <p class="sub">Tell me which database you use and what you would need: I answer in person.</p>
+        <div
+          class="contact"
+          data-mc-contact
+          data-lang="en"
+          data-label-name="Your name"
+          data-label-email="Your e-mail"
+          data-label-message="What you want to tell me"
+          data-label-button="Send"
+        ></div>
+        <noscript><p>The contact form needs JavaScript.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="app-soon" aria-labelledby="app-soon-title">
+    <h2 id="app-soon-title">Coming soon</h2>
+    <p>The editor will be available soon.</p>
+    <form method="dialog"><button class="button small">Close</button></form>
+  </dialog>
+
+  <footer>
+    <div class="wrap">
+      <p>Relwire is a project by MindContact di Luttino Roberto · VAT IT10699860010</p>
+      <p>No cookies, no tracking. Fonts and images served from here.</p>
+      <p><a href="#privacy-form">Privacy</a></p>
+    </div>
+  </footer>
+</body>
+</html>

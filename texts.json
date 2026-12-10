@@ -1,0 +1,316 @@
+{
+  "it": {
+    "title": "{name} — Scrivi le tabelle: diagramma e SQL escono dal testo",
+    "description": "Diagrammi di database dal testo: scrivi tabelle, campi, relazioni e viste e ottieni il diagramma entità-relazioni, il dizionario dei dati e l’SQL per PostgreSQL, MySQL, SQL Server e SQLite.",
+    "nav_label": "Sezioni",
+    "nav_offer": "Offerta",
+    "nav_how": "Come funziona",
+    "nav_features": "Funzioni",
+    "nav_contact": "Contatti",
+    "theme_to_dark": "Passa al tema scuro",
+    "theme_to_light": "Passa al tema chiaro",
+    "cta_app": "Apri l’editor",
+    "cta_contact": "Scrivimi",
+    "app_soon_title": "Presto disponibile",
+    "app_soon_text": "L’editor sarà presto disponibile.",
+    "app_soon_close": "Chiudi",
+    "eyebrow": "CustomerID int >- Customer.CustomerID",
+    "claims": [
+      "Scrivi le tabelle. <em>Il diagramma si disegna da solo.</em>",
+      "Lo schema, <em>un campo per riga.</em>",
+      "Dal testo <em>all’SQL che lo crea.</em>",
+      "Meno mouse, <em>più schema.</em>"
+    ],
+    "lead": "{name} disegna i diagrammi di database dal testo. Scrivi tabelle, campi, relazioni e viste: il diagramma, il dizionario dei dati e l’SQL escono dal testo, sempre allineati.",
+    "demo_text_title": "negozio.txt",
+    "demo_schema_title": "diagramma",
+    "demo_alt": "Diagramma entità-relazioni di tre tabelle e una vista, generato dal testo a fianco",
+    "notice_where": "riga 14",
+    "notice": "OrderNote non ha una chiave primaria.",
+    "offer_h2": "Offerta di lancio",
+    "offer_sub": "Per chi arriva adesso, mentre {name} cresce.",
+    "offer_founders_tag": "Fondatori",
+    "offer_founders_title": "{freeMonths} mesi gratis, poi {discountPercent}% di sconto per sempre",
+    "offer_founders_text": "Per i primi {seats} che confermano l’account: schemi illimitati e tutte le funzionalità.",
+    "offer_seats": "Restano {left} posti su {seats}",
+    "offer_cta": "Prendi il tuo posto",
+    "offer_referral_tag": "Porta un collega",
+    "offer_referral_title": "{months} mesi gratis a testa",
+    "offer_referral_text": "Quando ti registri ricevi un collegamento da girare ai colleghi. Per ognuno che conferma l’account, {months} mesi in più a te e a lui, fino a {maxMonths} mesi.",
+    "offer_note": "I mesi gratis si contano da quando il servizio diventa a pagamento.",
+    "how_h2": "Dal testo al database in tre mosse",
+    "how_sub": "Niente riquadri da trascinare per cominciare, niente linee da raddrizzare.",
+    "steps": [
+      [
+        "Scrivi",
+        "Il nome della tabella, una riga di trattini, un campo per riga: «Email varchar(200) UNIQUE». Le relazioni si scrivono sul campo: «>- Customer.CustomerID»."
+      ],
+      [
+        "Controlla",
+        "Gli avvisi ti seguono mentre scrivi: tabelle e campi che non esistono, tipi che non combaciano, chiavi esterne che non puntano a una chiave."
+      ],
+      [
+        "Consegna",
+        "SQL per il tuo database, diagramma in SVG, PNG o PDF, dizionario dei dati in CSV, un collegamento in sola lettura per chi deve solo guardare."
+      ]
+    ],
+    "features_h2": "Fatto per chi lo schema lo tiene in un file",
+    "features_sub": "Il testo è l’unica cosa da salvare: sta in un repository, si confronta riga per riga, si rilegge fra un anno.",
+    "groups": [
+      [
+        "text",
+        "Scrivi",
+        [
+          "Parole che conosci già: PK, FK, NULL, UNIQUE, INDEX, default.",
+          "Aiuto in linea, suggerimenti e menu comandi sempre a portata di tastiera.",
+          "Le viste fanno parte dello schema: dici da quali campi prendono le colonne, o scrivi la query.",
+          "Chiavi composte, lati facoltativi, tabelle che puntano a sé stesse."
+        ]
+      ],
+      [
+        "tree",
+        "Disegna",
+        [
+          "Il diagramma nasce dal testo: non può restare indietro.",
+          "Trascini una tabella e la posizione finisce nel testo, con il resto.",
+          "Clicchi un campo o una linea e torni alla sua riga.",
+          "Tema chiaro e scuro, zoom, esportazione in SVG, PNG e PDF."
+        ]
+      ],
+      [
+        "file",
+        "Genera",
+        [
+          "SQL per PostgreSQL, MySQL e MariaDB, SQL Server e SQLite.",
+          "Chiavi primarie, vincoli di unicità, indici, chiavi esterne e viste.",
+          "L’SQL generato è provato su database veri, non solo letto.",
+          "Dizionario dei dati in CSV, tabella per tabella."
+        ]
+      ],
+      [
+        "send",
+        "Importa",
+        [
+          "Incolli le CREATE TABLE di un database che esiste e ne ottieni il testo.",
+          "Legge i dump di PostgreSQL, MySQL, SQL Server e SQLite, viste comprese.",
+          "Quello che il linguaggio non sa dire te lo elenca, invece di perderlo.",
+          "Chi scrive già così i suoi schemi può continuare: la sintassi dei campi è quella che conosce."
+        ]
+      ],
+      [
+        "folder",
+        "Organizza",
+        [
+          "Schemi salvati in cartelle, con stato, note e ricerca.",
+          "Versioni a ogni salvataggio, da confrontare e riprendere.",
+          "Modelli da cui partire e blocchi di tabelle da riusare.",
+          "Uno spazio di lavoro condiviso con i colleghi, con ruoli diversi."
+        ]
+      ]
+    ],
+    "sign_h2": "Lo strumento disegna. Lo schema è tuo.",
+    "caution": "Gli avvisi di {name} sono indicativi e l’SQL generato va letto e provato prima di eseguirlo su un database, soprattutto se contiene dati: {name} non sostituisce la progettazione della base di dati né la verifica delle migrazioni.",
+    "faq_h2": "Domande frequenti",
+    "faq": [
+      [
+        "Che cos’è {name}?",
+        "{name} è uno strumento che disegna diagrammi di database dal testo. Descrivi tabelle, campi, relazioni e viste e dal testo escono il diagramma entità-relazioni, il dizionario dei dati e l’SQL che crea lo schema."
+      ],
+      [
+        "Per chi è pensato?",
+        "Per sviluppatori, analisti e chi progetta basi di dati e vuole tenere lo schema in un file di testo, sotto controllo di versione, invece che in un disegno."
+      ],
+      [
+        "Per quali database genera l’SQL?",
+        "PostgreSQL, MySQL e MariaDB, SQL Server e SQLite. I tipi scritti in forma breve diventano quelli del database scelto; gli altri sono copiati come li scrivi."
+      ],
+      [
+        "Posso partire da un database che esiste già?",
+        "Sì. Incolli le istruzioni che lo creano (CREATE TABLE, ALTER TABLE, CREATE INDEX, CREATE VIEW) e ottieni il testo dello schema, da sistemare e disegnare."
+      ],
+      [
+        "Le viste sono supportate?",
+        "Sì. Una vista è scritta come una tabella: ogni colonna dice da quale campo viene, oppure scrivi tu la query. Nel diagramma è collegata alle tabelle che legge e nell’SQL diventa CREATE VIEW."
+      ],
+      [
+        "Devo installare qualcosa?",
+        "No. Si usa dal browser, su computer e tablet."
+      ],
+      [
+        "Dove finisce il testo che scrivo?",
+        "Nel tuo browser finché non salvi. Gli schemi salvati stanno nello spazio di lavoro del tuo account, con cartelle e versioni."
+      ]
+    ],
+    "contact_h2": "Vuoi usarlo sul tuo prossimo schema?",
+    "contact_sub": "Scrivimi che database usi e cosa ti servirebbe: rispondo di persona.",
+    "label_name": "Come ti chiami",
+    "label_email": "La tua e-mail",
+    "label_message": "Cosa mi vuoi dire",
+    "label_button": "Manda",
+    "noscript": "Il modulo di contatto richiede JavaScript.",
+    "footer_owner": "{name} è un progetto MindContact di Luttino Roberto · P.IVA 10699860010",
+    "footer_tracking": "Nessun cookie né tracciamento. Caratteri e immagini serviti da qui.",
+    "code": "Customer as c\n-\nCustomerID PK int AUTOINCREMENT\nName string INDEX\nEmail varchar(200) UNIQUE\n\nOrder as o\n-\nOrderID PK int AUTOINCREMENT\nCustomerID int >- c.CustomerID\nTotal money\nPlaced datetime\n\nOrderNote\n-\nOrderID int >- o.OrderID\nText text\n\nview CustomerOrders\n-\nCustomer <- c.Name\nOrderID <- o.OrderID\nTotal <- o.Total\n",
+    "nav_video": "Video",
+    "video_h2": "Guardalo in quaranta secondi",
+    "video_sub": "Lo schema di un negozio scritto riga per riga: il diagramma che cresce, una tabella trascinata, il dizionario dei dati e l’SQL per tre database.",
+    "video_label": "Video: {name} in quaranta secondi"
+  },
+  "en": {
+    "title": "{name} — Write the tables: diagram and SQL come from the text",
+    "description": "Database diagrams from text: write tables, fields, relationships and views and get the entity-relationship diagram, the data dictionary and the SQL for PostgreSQL, MySQL, SQL Server and SQLite.",
+    "nav_label": "Sections",
+    "nav_offer": "Offer",
+    "nav_how": "How it works",
+    "nav_features": "Features",
+    "nav_contact": "Contact",
+    "theme_to_dark": "Switch to dark theme",
+    "theme_to_light": "Switch to light theme",
+    "cta_app": "Open the editor",
+    "cta_contact": "Write to me",
+    "app_soon_title": "Coming soon",
+    "app_soon_text": "The editor will be available soon.",
+    "app_soon_close": "Close",
+    "eyebrow": "CustomerID int >- Customer.CustomerID",
+    "claims": [
+      "Write the tables. <em>The diagram draws itself.</em>",
+      "The schema, <em>one field per line.</em>",
+      "From text <em>to the SQL that creates it.</em>",
+      "Less mouse, <em>more schema.</em>"
+    ],
+    "lead": "{name} draws database diagrams from text. Write tables, fields, relationships and views: the diagram, the data dictionary and the SQL come from the text, always in step.",
+    "demo_text_title": "shop.txt",
+    "demo_schema_title": "diagram",
+    "demo_alt": "Entity-relationship diagram of three tables and a view, generated from the text beside it",
+    "notice_where": "line 14",
+    "notice": "OrderNote has no primary key.",
+    "offer_h2": "Launch offer",
+    "offer_sub": "For who joins now, while {name} grows.",
+    "offer_founders_tag": "Founders",
+    "offer_founders_title": "{freeMonths} months free, then {discountPercent}% off for good",
+    "offer_founders_text": "For the first {seats} who confirm their account: unlimited diagrams and every feature.",
+    "offer_seats": "{left} of {seats} seats left",
+    "offer_cta": "Take your seat",
+    "offer_referral_tag": "Bring a colleague",
+    "offer_referral_title": "{months} months free each",
+    "offer_referral_text": "When you sign up you get a link to pass on to colleagues. For each one who confirms an account, {months} more months for you and for them, up to {maxMonths} months.",
+    "offer_note": "The free months count from when the service becomes a paid one.",
+    "how_h2": "From text to database in three moves",
+    "how_sub": "No boxes to drag to get started, no lines to straighten.",
+    "steps": [
+      [
+        "Write",
+        "The name of the table, a line of dashes, one field per line: \"Email varchar(200) UNIQUE\". Relationships are written on the field: \">- Customer.CustomerID\"."
+      ],
+      [
+        "Check",
+        "Notices follow you as you write: tables and fields that do not exist, types that do not match, foreign keys that do not point to a key."
+      ],
+      [
+        "Deliver",
+        "SQL for your database, the diagram as SVG, PNG or PDF, the data dictionary as CSV, a read-only link for who only has to look."
+      ]
+    ],
+    "features_h2": "Made for who keeps the schema in a file",
+    "features_sub": "The text is the only thing to save: it lives in a repository, is compared line by line, is read again a year later.",
+    "groups": [
+      [
+        "text",
+        "Write",
+        [
+          "Words you already know: PK, FK, NULL, UNIQUE, INDEX, default.",
+          "Inline help, suggestions and a command menu always at your fingertips.",
+          "Views are part of the schema: say which fields their columns come from, or write the query.",
+          "Composite keys, optional sides, tables that point to themselves."
+        ]
+      ],
+      [
+        "tree",
+        "Draw",
+        [
+          "The diagram is born from the text: it cannot fall behind.",
+          "Drag a table and its place goes into the text, with the rest.",
+          "Click a field or a line and you are back on its line.",
+          "Light and dark theme, zoom, export as SVG, PNG and PDF."
+        ]
+      ],
+      [
+        "file",
+        "Generate",
+        [
+          "SQL for PostgreSQL, MySQL and MariaDB, SQL Server and SQLite.",
+          "Primary keys, unique constraints, indexes, foreign keys and views.",
+          "The generated SQL is tried on real databases, not just read.",
+          "The data dictionary as CSV, table by table."
+        ]
+      ],
+      [
+        "send",
+        "Import",
+        [
+          "Paste the CREATE TABLEs of a database that exists and get its text.",
+          "It reads dumps of PostgreSQL, MySQL, SQL Server and SQLite, views included.",
+          "What the language cannot say is listed for you, not lost.",
+          "Who already writes schemas this way can go on: the field syntax is the one they know."
+        ]
+      ],
+      [
+        "folder",
+        "Organise",
+        [
+          "Saved diagrams in folders, with state, notes and search.",
+          "A version at every save, to compare and to take back.",
+          "Templates to start from and blocks of tables to reuse.",
+          "A workspace shared with colleagues, with different roles."
+        ]
+      ]
+    ],
+    "sign_h2": "The tool draws. The schema is yours.",
+    "caution": "The notices of {name} are indicative and the generated SQL is to be read and tried before it is run on a database, above all one that holds data: {name} replaces neither the design of the database nor the verification of migrations.",
+    "faq_h2": "Frequently asked questions",
+    "faq": [
+      [
+        "What is {name}?",
+        "{name} is a tool that draws database diagrams from text. You describe tables, fields, relationships and views and from the text come the entity-relationship diagram, the data dictionary and the SQL that creates the schema."
+      ],
+      [
+        "Who is it for?",
+        "For developers, analysts and database designers who want to keep the schema in a text file, under version control, rather than in a drawing."
+      ],
+      [
+        "Which databases does it write SQL for?",
+        "PostgreSQL, MySQL and MariaDB, SQL Server and SQLite. Types written in their short form become those of the chosen database; the others are copied as you write them."
+      ],
+      [
+        "Can I start from a database that already exists?",
+        "Yes. Paste the statements that create it (CREATE TABLE, ALTER TABLE, CREATE INDEX, CREATE VIEW) and you get the text of the schema, to tidy up and draw."
+      ],
+      [
+        "Are views supported?",
+        "Yes. A view is written like a table: each column says which field it comes from, or you write the query yourself. In the diagram it is tied to the tables it reads and in the SQL it becomes CREATE VIEW."
+      ],
+      [
+        "Do I have to install anything?",
+        "No. It runs in the browser, on computers and tablets."
+      ],
+      [
+        "Where does the text I write go?",
+        "It stays in your browser until you save. Saved diagrams are in the workspace of your account, with folders and versions."
+      ]
+    ],
+    "contact_h2": "Want to use it on your next schema?",
+    "contact_sub": "Tell me which database you use and what you would need: I answer in person.",
+    "label_name": "Your name",
+    "label_email": "Your e-mail",
+    "label_message": "What you want to tell me",
+    "label_button": "Send",
+    "noscript": "The contact form needs JavaScript.",
+    "footer_owner": "{name} is a project by MindContact di Luttino Roberto · VAT IT10699860010",
+    "footer_tracking": "No cookies, no tracking. Fonts and images served from here.",
+    "code": "Customer as c\n-\nCustomerID PK int AUTOINCREMENT\nName string INDEX\nEmail varchar(200) UNIQUE\n\nOrder as o\n-\nOrderID PK int AUTOINCREMENT\nCustomerID int >- c.CustomerID\nTotal money\nPlaced datetime\n\nOrderNote\n-\nOrderID int >- o.OrderID\nText text\n\nview CustomerOrders\n-\nCustomer <- c.Name\nOrderID <- o.OrderID\nTotal <- o.Total\n",
+    "nav_video": "Video",
+    "video_h2": "Watch it in forty seconds",
+    "video_sub": "The schema of a shop written line by line: the diagram growing, a table dragged, the data dictionary and the SQL for three databases. Captions in Italian.",
+    "video_label": "Video: {name} in forty seconds"
+  }
+}
