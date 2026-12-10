@@ -64,7 +64,9 @@
           "Parole che conosci già: PK, FK, NULL, UNIQUE, INDEX, default.",
           "Aiuto in linea, suggerimenti e menu comandi sempre a portata di tastiera.",
           "Le viste fanno parte dello schema: dici da quali campi prendono le colonne, o scrivi la query.",
-          "Chiavi composte, lati facoltativi, tabelle che puntano a sé stesse."
+          "Chiavi composte, lati facoltativi, tabelle che puntano a sé stesse.",
+          "Note, condizioni e liste di valori sui campi; cosa succede alle righe collegate quando ne cancelli una.",
+          "Regole di casa controllate mentre scrivi: stile dei nomi, indice su ogni chiave esterna, campi che ogni tabella deve avere."
         ]
       ],
       [
@@ -74,7 +76,8 @@
           "Il diagramma nasce dal testo: non può restare indietro.",
           "Trascini una tabella e la posizione finisce nel testo, con il resto.",
           "Clicchi un campo o una linea e torni alla sua riga.",
-          "Tema chiaro e scuro, zoom, esportazione in SVG, PNG e PDF."
+          "Tema chiaro e scuro, zoom, esportazione in SVG, PNG e PDF.",
+          "Gruppi e colori con legenda; disegno con le sole chiavi o i soli nomi quando lo schema è grande."
         ]
       ],
       [
@@ -82,9 +85,11 @@
         "Genera",
         [
           "SQL per PostgreSQL, MySQL e MariaDB, SQL Server e SQLite.",
-          "Chiavi primarie, vincoli di unicità, indici, chiavi esterne e viste.",
+          "Chiavi primarie, vincoli di unicità, indici anche su più campi o parziali, chiavi esterne e viste.",
           "L’SQL generato è provato su database veri, non solo letto.",
-          "Dizionario dei dati in CSV, tabella per tabella."
+          "Dizionario dei dati in CSV, tabella per tabella.",
+          "SQL di migrazione: porta il database da una versione salvata al testo che hai davanti.",
+          "Lo stesso schema come Prisma, Entity Framework Core, DBML, Mermaid o Markdown, e righe di esempio per provarlo."
         ]
       ],
       [
@@ -104,7 +109,8 @@
           "Schemi salvati in cartelle, con stato, note e ricerca.",
           "Versioni a ogni salvataggio, da confrontare e riprendere.",
           "Modelli da cui partire e blocchi di tabelle da riusare.",
-          "Uno spazio di lavoro condiviso con i colleghi, con ruoli diversi."
+          "Uno spazio di lavoro condiviso con i colleghi, con ruoli diversi.",
+          "Una cartella di esempi realistici da cui partire: e-commerce, CRM, fatturazione, helpdesk, prenotazioni."
         ]
       ]
     ],
@@ -134,7 +140,11 @@
       ],
       [
         "Devo installare qualcosa?",
-        "No. Si usa dal browser, su computer e tablet."
+        "No. Si usa dal browser, su computer e tablet; chi vuole la installa come app."
+      ],
+      [
+        "Come aggiorno un database che esiste già?",
+        "Salvi lo schema, lo modifichi e chiedi la migrazione: ottieni l’SQL che porta il database dalla versione salvata al testo attuale, per PostgreSQL, MySQL e MariaDB, SQL Server e SQLite. Una tabella o un campo che cambiano nome vengono eliminati e ricreati: se contengono dati, rinominali a mano nell’SQL."
       ],
       [
         "Dove finisce il testo che scrivo?",
@@ -221,7 +231,9 @@
           "Words you already know: PK, FK, NULL, UNIQUE, INDEX, default.",
           "Inline help, suggestions and a command menu always at your fingertips.",
           "Views are part of the schema: say which fields their columns come from, or write the query.",
-          "Composite keys, optional sides, tables that point to themselves."
+          "Composite keys, optional sides, tables that point to themselves.",
+          "Notes, conditions and lists of values on fields; what happens to the rows tied to one you delete.",
+          "House rules checked as you write: how names are written, an index on every foreign key, the fields every table must have."
         ]
       ],
       [
@@ -231,7 +243,8 @@
           "The diagram is born from the text: it cannot fall behind.",
           "Drag a table and its place goes into the text, with the rest.",
           "Click a field or a line and you are back on its line.",
-          "Light and dark theme, zoom, export as SVG, PNG and PDF."
+          "Light and dark theme, zoom, export as SVG, PNG and PDF.",
+          "Groups and colours with a legend; a drawing of keys only or names only when the schema is large."
         ]
       ],
       [
@@ -239,9 +252,11 @@
         "Generate",
         [
           "SQL for PostgreSQL, MySQL and MariaDB, SQL Server and SQLite.",
-          "Primary keys, unique constraints, indexes, foreign keys and views.",
+          "Primary keys, unique constraints, indexes over several fields or some rows only, foreign keys and views.",
           "The generated SQL is tried on real databases, not just read.",
-          "The data dictionary as CSV, table by table."
+          "The data dictionary as CSV, table by table.",
+          "Migration SQL: it takes the database from a saved version to the text in front of you.",
+          "The same schema as Prisma, Entity Framework Core, DBML, Mermaid or Markdown, and sample rows to try it with."
         ]
       ],
       [
@@ -261,7 +276,8 @@
           "Saved diagrams in folders, with state, notes and search.",
           "A version at every save, to compare and to take back.",
           "Templates to start from and blocks of tables to reuse.",
-          "A workspace shared with colleagues, with different roles."
+          "A workspace shared with colleagues, with different roles.",
+          "A folder of realistic examples to start from: e-commerce, CRM, invoicing, helpdesk, bookings."
         ]
       ]
     ],
@@ -291,7 +307,11 @@
       ],
       [
         "Do I have to install anything?",
-        "No. It runs in the browser, on computers and tablets."
+        "No. It runs in the browser, on computers and tablets; who wants to can install it as an app."
+      ],
+      [
+        "How do I update a database that already exists?",
+        "Save the diagram, change it and ask for the migration: you get the SQL that takes the database from the saved version to the present text, for PostgreSQL, MySQL and MariaDB, SQL Server and SQLite. A table or a field that changes name is dropped and made again: if it holds data, rename it by hand in the SQL."
       ],
       [
         "Where does the text I write go?",
