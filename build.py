@@ -3,10 +3,10 @@
 
 Usage: python3 build.py [-d]
 
-  -d  first ask the running API (RELWIRE_API_URL, default http://localhost:4322)
+  -d  first ask the running API (DABAFLOW_API_URL, default http://localhost:4322)
       for the diagram of the sample text and save it as site/assets/diagram.svg.
-      The app draws only for who is signed in: RELWIRE_EMAIL and
-      RELWIRE_PASSWORD are a development account of that app
+      The app draws only for who is signed in: DABAFLOW_EMAIL and
+      DABAFLOW_PASSWORD are a development account of that app
 
 Writes site/index.html (Italian) and site/en/index.html (English). Both are
 generated: edit page.html or texts.json and run this again, never the output.
@@ -25,7 +25,7 @@ HERE = Path(__file__).parent
 SITE = HERE / "site"
 
 # The product name: the pages say it only through this.
-NAME = "Relwire"
+NAME = "Dabaflow"
 
 # Line icons of the feature cards, drawn on a 24x24 grid.
 ICONS = {
@@ -127,10 +127,10 @@ def render(template: str, lang: str, texts: dict) -> str:
 
 def fetch_diagram(code: str) -> None:
     """The sample text drawn by the app itself: the picture on the page is real output."""
-    api = os.environ.get("RELWIRE_API_URL", "http://localhost:4322").rstrip("/")
-    email, password = os.environ.get("RELWIRE_EMAIL"), os.environ.get("RELWIRE_PASSWORD")
+    api = os.environ.get("DABAFLOW_API_URL", "http://localhost:4322").rstrip("/")
+    email, password = os.environ.get("DABAFLOW_EMAIL"), os.environ.get("DABAFLOW_PASSWORD")
     if not email or not password:
-        sys.exit("RELWIRE_EMAIL and RELWIRE_PASSWORD are needed: see -h.")
+        sys.exit("DABAFLOW_EMAIL and DABAFLOW_PASSWORD are needed: see -h.")
     headers = {"content-type": "application/json"}
     login = urllib.request.Request(f"{api}/auth/login", data=json.dumps({"email": email, "password": password}).encode(), headers=headers)
     with urllib.request.urlopen(login, timeout=20) as response:

@@ -14,7 +14,7 @@
   <script>
     // Before first paint, so a saved theme never flashes the other one.
     try {
-      var theme = localStorage.getItem('relwire.theme');
+      var theme = localStorage.getItem('dabaflow.theme');
       if (theme !== 'dark' && theme !== 'light') {
         theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
       }
@@ -112,7 +112,7 @@
         <p class="sub">{{video_sub}}</p>
         <!-- Nothing is downloaded until the visitor presses play. -->
         <video class="promo" controls playsinline preload="none" width="1920" height="1080" poster="{{base}}assets/video-poster.jpg" aria-label="{{video_label}}">
-          <source src="{{base}}assets/relwire-promo.mp4" type="video/mp4">
+          <source src="{{base}}assets/dabaflow-promo.mp4" type="video/mp4">
         </video>
       </div>
     </section>

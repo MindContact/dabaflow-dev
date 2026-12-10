@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <title>Relwire — Scrivi le tabelle: diagramma e SQL escono dal testo</title>
+  <title>Dabaflow — Scrivi le tabelle: diagramma e SQL escono dal testo</title>
   <meta name="description" content="Diagrammi di database dal testo: scrivi tabelle, campi, relazioni e viste e ottieni il diagramma entità-relazioni, il dizionario dei dati e l’SQL per PostgreSQL, MySQL, SQL Server e SQLite.">
   <!-- Not for search engines until the product has its name and its address. -->
   <meta name="robots" content="noindex">
@@ -14,7 +14,7 @@
   <script>
     // Before first paint, so a saved theme never flashes the other one.
     try {
-      var theme = localStorage.getItem('relwire.theme');
+      var theme = localStorage.getItem('dabaflow.theme');
       if (theme !== 'dark' && theme !== 'light') {
         theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
       }
@@ -27,14 +27,14 @@
 <body>
   <header class="top">
     <div class="wrap">
-      <a class="brand" href="#top" aria-label="Relwire">
+      <a class="brand" href="#top" aria-label="Dabaflow">
         <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
           <rect width="32" height="32" rx="7" />
           <path d="M14 11h2.5v10H19" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
           <rect class="mark" x="5" y="6" width="9" height="10" rx="1.5" fill="none" stroke-width="2.2" />
           <rect class="mark" x="19" y="16" width="9" height="10" rx="1.5" fill="none" stroke-width="2.2" />
         </svg>
-        Relwire
+        Dabaflow
       </a>
       <nav class="nav" aria-label="Sezioni">
         <a href="#offer" data-offer hidden>Offerta</a>
@@ -56,7 +56,7 @@
       <div class="wrap">
         <p class="eyebrow">CustomerID int &gt;- Customer.CustomerID</p>
         <h1 id="claim" data-claims="[&quot;Scrivi le tabelle. &lt;em&gt;Il diagramma si disegna da solo.&lt;/em&gt;&quot;, &quot;Lo schema, &lt;em&gt;un campo per riga.&lt;/em&gt;&quot;, &quot;Dal testo &lt;em&gt;all’SQL che lo crea.&lt;/em&gt;&quot;, &quot;Meno mouse, &lt;em&gt;più schema.&lt;/em&gt;&quot;]">Scrivi le tabelle. <em>Il diagramma si disegna da solo.</em></h1>
-        <p class="lead">Relwire disegna i diagrammi di database dal testo. Scrivi tabelle, campi, relazioni e viste: il diagramma, il dizionario dei dati e l’SQL escono dal testo, sempre allineati.</p>
+        <p class="lead">Dabaflow disegna i diagrammi di database dal testo. Scrivi tabelle, campi, relazioni e viste: il diagramma, il dizionario dei dati e l’SQL escono dal testo, sempre allineati.</p>
         <p class="actions">
           <a class="button" href="#contact" data-app-link>Apri l’editor</a>
           <a class="button ghost" href="#contact">Scrivimi</a>
@@ -106,7 +106,7 @@ Total <span class="n">&lt;-</span> <span class="k">o.Total</span>
     <section id="offer" data-offer hidden>
       <div class="wrap">
         <h2>Offerta di lancio</h2>
-        <p class="sub">Per chi arriva adesso, mentre Relwire cresce.</p>
+        <p class="sub">Per chi arriva adesso, mentre Dabaflow cresce.</p>
         <div class="offer">
           <article class="offer-card founders" data-offer-part="founders" hidden>
             <p class="offer-tag">Fondatori</p>
@@ -134,8 +134,8 @@ Total <span class="n">&lt;-</span> <span class="k">o.Total</span>
         <h2>Guardalo in quaranta secondi</h2>
         <p class="sub">Lo schema di un negozio scritto riga per riga: il diagramma che cresce, una tabella trascinata, il dizionario dei dati e l’SQL per tre database.</p>
         <!-- Nothing is downloaded until the visitor presses play. -->
-        <video class="promo" controls playsinline preload="none" width="1920" height="1080" poster="assets/video-poster.jpg" aria-label="Video: Relwire in quaranta secondi">
-          <source src="assets/relwire-promo.mp4" type="video/mp4">
+        <video class="promo" controls playsinline preload="none" width="1920" height="1080" poster="assets/video-poster.jpg" aria-label="Video: Dabaflow in quaranta secondi">
+          <source src="assets/dabaflow-promo.mp4" type="video/mp4">
         </video>
       </div>
     </section>
@@ -169,7 +169,7 @@ Total <span class="n">&lt;-</span> <span class="k">o.Total</span>
     <section id="sign">
       <div class="wrap">
         <h2>Lo strumento disegna. Lo schema è tuo.</h2>
-        <p class="caution">Gli avvisi di Relwire sono indicativi e l’SQL generato va letto e provato prima di eseguirlo su un database, soprattutto se contiene dati: Relwire non sostituisce la progettazione della base di dati né la verifica delle migrazioni.</p>
+        <p class="caution">Gli avvisi di Dabaflow sono indicativi e l’SQL generato va letto e provato prima di eseguirlo su un database, soprattutto se contiene dati: Dabaflow non sostituisce la progettazione della base di dati né la verifica delle migrazioni.</p>
       </div>
     </section>
 
@@ -177,7 +177,7 @@ Total <span class="n">&lt;-</span> <span class="k">o.Total</span>
       <div class="wrap">
         <h2>Domande frequenti</h2>
         <div class="faq">
-          <details><summary>Che cos’è Relwire?</summary><p>Relwire è uno strumento che disegna diagrammi di database dal testo. Descrivi tabelle, campi, relazioni e viste e dal testo escono il diagramma entità-relazioni, il dizionario dei dati e l’SQL che crea lo schema.</p></details>
+          <details><summary>Che cos’è Dabaflow?</summary><p>Dabaflow è uno strumento che disegna diagrammi di database dal testo. Descrivi tabelle, campi, relazioni e viste e dal testo escono il diagramma entità-relazioni, il dizionario dei dati e l’SQL che crea lo schema.</p></details>
           <details><summary>Per chi è pensato?</summary><p>Per sviluppatori, analisti e chi progetta basi di dati e vuole tenere lo schema in un file di testo, sotto controllo di versione, invece che in un disegno.</p></details>
           <details><summary>Per quali database genera l’SQL?</summary><p>PostgreSQL, MySQL e MariaDB, SQL Server e SQLite. I tipi scritti in forma breve diventano quelli del database scelto; gli altri sono copiati come li scrivi.</p></details>
           <details><summary>Posso partire da un database che esiste già?</summary><p>Sì. Incolli le istruzioni che lo creano (CREATE TABLE, ALTER TABLE, CREATE INDEX, CREATE VIEW) e ottieni il testo dello schema, da sistemare e disegnare.</p></details>
@@ -214,7 +214,7 @@ Total <span class="n">&lt;-</span> <span class="k">o.Total</span>
 
   <footer>
     <div class="wrap">
-      <p>Relwire è un progetto MindContact di Luttino Roberto · P.IVA 10699860010</p>
+      <p>Dabaflow è un progetto MindContact di Luttino Roberto · P.IVA 10699860010</p>
       <p>Nessun cookie né tracciamento. Caratteri e immagini serviti da qui.</p>
       <p><a href="#privacy-form">Privacy</a></p>
     </div>

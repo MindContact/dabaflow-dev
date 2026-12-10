@@ -1,6 +1,6 @@
-# relwire.it
+# dabaflow.it
 
-The presentation site of Relwire, text-driven database diagrams: you write tables, fields,
+The presentation site of Dabaflow, text-driven database diagrams: you write tables, fields,
 relationships and views as text and get the entity-relationship diagram, the data dictionary and
 the SQL. One static page, in Italian (`/`) and English (`/en/`).
 
@@ -31,11 +31,11 @@ Edit `page.html` (layout) or `texts.json` (copy, it/en) and rebuild. `site/index
 To remake it when the sample or the app's drawing changes, with the app's development stack running:
 
 ```bash
-RELWIRE_EMAIL=… RELWIRE_PASSWORD=… python3 build.py -d
+DABAFLOW_EMAIL=… DABAFLOW_PASSWORD=… python3 build.py -d
 ```
 
 The app draws only for who is signed in, so the two variables name a development account of the
-local app; `RELWIRE_API_URL` is the address of its API (default `http://localhost:4322`).
+local app; `DABAFLOW_API_URL` is the address of its API (default `http://localhost:4322`).
 
 ## Configuration
 
@@ -44,7 +44,7 @@ local app; `RELWIRE_API_URL` is the address of its API (default `http://localhos
 | `site/assets/site.js` | `APP_URL` | Public address of the app (`https://…`). Empty: the "open the editor" buttons open a "coming soon" notice instead of the app. On `localhost` they open the development app on port 4320 |
 | `site/assets/site.js` | `API_URL` | Public address of the app's API. The launch offer is read from its `/promo` and shown only while the app says the offer is on; every figure is the app's. Empty: no offer on the page. On `localhost` the page asks the development API on port 4322 |
 
-Relwire has no public access: the buttons lead to the app's sign-in page, and who has no account
+Dabaflow has no public access: the buttons lead to the app's sign-in page, and who has no account
 signs up from there.
 
 The contact form is the [mindcontact-forms](https://forms.mindcontact.net) widget. It takes the
@@ -65,5 +65,5 @@ None yet: where and when the site is published is still to be decided.
 | `texts.json` | Copy, Italian and English |
 | `build.py` | Builds the two pages; a missing text stops the build |
 | `site/` | The site: the generated pages, `assets/` (styles, script, the sample diagram, the IBM Plex typeface in `fonts/` with its licence), `favicon.svg` |
-| `site/assets/relwire-promo.mp4`, `video-poster.jpg` | The promo video and its still, made in the app's repository (`marketing/video/build.sh` there copies them here) |
+| `site/assets/dabaflow-promo.mp4`, `video-poster.jpg` | The promo video and its still, made in the app's repository (`marketing/video/build.sh` there copies them here) |
 | `scripts/test.sh` | Verification gate |

@@ -64,7 +64,7 @@ toggle.setAttribute('aria-label', label());
 toggle.addEventListener('click', () => {
   root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
   try {
-    localStorage.setItem('relwire.theme', root.dataset.theme);
+    localStorage.setItem('dabaflow.theme', root.dataset.theme);
   } catch {
     // Storage blocked: the choice lasts for this visit only.
   }

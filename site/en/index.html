@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Relwire — Write the tables: diagram and SQL come from the text</title>
+  <title>Dabaflow — Write the tables: diagram and SQL come from the text</title>
   <meta name="description" content="Database diagrams from text: write tables, fields, relationships and views and get the entity-relationship diagram, the data dictionary and the SQL for PostgreSQL, MySQL, SQL Server and SQLite.">
   <!-- Not for search engines until the product has its name and its address. -->
   <meta name="robots" content="noindex">
@@ -14,7 +14,7 @@
   <script>
     // Before first paint, so a saved theme never flashes the other one.
     try {
-      var theme = localStorage.getItem('relwire.theme');
+      var theme = localStorage.getItem('dabaflow.theme');
       if (theme !== 'dark' && theme !== 'light') {
         theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
       }
@@ -27,14 +27,14 @@
 <body>
   <header class="top">
     <div class="wrap">
-      <a class="brand" href="#top" aria-label="Relwire">
+      <a class="brand" href="#top" aria-label="Dabaflow">
         <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
           <rect width="32" height="32" rx="7" />
           <path d="M14 11h2.5v10H19" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
           <rect class="mark" x="5" y="6" width="9" height="10" rx="1.5" fill="none" stroke-width="2.2" />
           <rect class="mark" x="19" y="16" width="9" height="10" rx="1.5" fill="none" stroke-width="2.2" />
         </svg>
-        Relwire
+        Dabaflow
       </a>
       <nav class="nav" aria-label="Sections">
         <a href="#offer" data-offer hidden>Offer</a>
@@ -56,7 +56,7 @@
       <div class="wrap">
         <p class="eyebrow">CustomerID int &gt;- Customer.CustomerID</p>
         <h1 id="claim" data-claims="[&quot;Write the tables. &lt;em&gt;The diagram draws itself.&lt;/em&gt;&quot;, &quot;The schema, &lt;em&gt;one field per line.&lt;/em&gt;&quot;, &quot;From text &lt;em&gt;to the SQL that creates it.&lt;/em&gt;&quot;, &quot;Less mouse, &lt;em&gt;more schema.&lt;/em&gt;&quot;]">Write the tables. <em>The diagram draws itself.</em></h1>
-        <p class="lead">Relwire draws database diagrams from text. Write tables, fields, relationships and views: the diagram, the data dictionary and the SQL come from the text, always in step.</p>
+        <p class="lead">Dabaflow draws database diagrams from text. Write tables, fields, relationships and views: the diagram, the data dictionary and the SQL come from the text, always in step.</p>
         <p class="actions">
           <a class="button" href="#contact" data-app-link>Open the editor</a>
           <a class="button ghost" href="#contact">Write to me</a>
@@ -106,7 +106,7 @@ Total <span class="n">&lt;-</span> <span class="k">o.Total</span>
     <section id="offer" data-offer hidden>
       <div class="wrap">
         <h2>Launch offer</h2>
-        <p class="sub">For who joins now, while Relwire grows.</p>
+        <p class="sub">For who joins now, while Dabaflow grows.</p>
         <div class="offer">
           <article class="offer-card founders" data-offer-part="founders" hidden>
             <p class="offer-tag">Founders</p>
@@ -134,8 +134,8 @@ Total <span class="n">&lt;-</span> <span class="k">o.Total</span>
         <h2>Watch it in forty seconds</h2>
         <p class="sub">The schema of a shop written line by line: the diagram growing, a table dragged, the data dictionary and the SQL for three databases. Captions in Italian.</p>
         <!-- Nothing is downloaded until the visitor presses play. -->
-        <video class="promo" controls playsinline preload="none" width="1920" height="1080" poster="../assets/video-poster.jpg" aria-label="Video: Relwire in forty seconds">
-          <source src="../assets/relwire-promo.mp4" type="video/mp4">
+        <video class="promo" controls playsinline preload="none" width="1920" height="1080" poster="../assets/video-poster.jpg" aria-label="Video: Dabaflow in forty seconds">
+          <source src="../assets/dabaflow-promo.mp4" type="video/mp4">
         </video>
       </div>
     </section>
@@ -169,7 +169,7 @@ Total <span class="n">&lt;-</span> <span class="k">o.Total</span>
     <section id="sign">
       <div class="wrap">
         <h2>The tool draws. The schema is yours.</h2>
-        <p class="caution">The notices of Relwire are indicative and the generated SQL is to be read and tried before it is run on a database, above all one that holds data: Relwire replaces neither the design of the database nor the verification of migrations.</p>
+        <p class="caution">The notices of Dabaflow are indicative and the generated SQL is to be read and tried before it is run on a database, above all one that holds data: Dabaflow replaces neither the design of the database nor the verification of migrations.</p>
       </div>
     </section>
 
@@ -177,7 +177,7 @@ Total <span class="n">&lt;-</span> <span class="k">o.Total</span>
       <div class="wrap">
         <h2>Frequently asked questions</h2>
         <div class="faq">
-          <details><summary>What is Relwire?</summary><p>Relwire is a tool that draws database diagrams from text. You describe tables, fields, relationships and views and from the text come the entity-relationship diagram, the data dictionary and the SQL that creates the schema.</p></details>
+          <details><summary>What is Dabaflow?</summary><p>Dabaflow is a tool that draws database diagrams from text. You describe tables, fields, relationships and views and from the text come the entity-relationship diagram, the data dictionary and the SQL that creates the schema.</p></details>
           <details><summary>Who is it for?</summary><p>For developers, analysts and database designers who want to keep the schema in a text file, under version control, rather than in a drawing.</p></details>
           <details><summary>Which databases does it write SQL for?</summary><p>PostgreSQL, MySQL and MariaDB, SQL Server and SQLite. Types written in their short form become those of the chosen database; the others are copied as you write them.</p></details>
           <details><summary>Can I start from a database that already exists?</summary><p>Yes. Paste the statements that create it (CREATE TABLE, ALTER TABLE, CREATE INDEX, CREATE VIEW) and you get the text of the schema, to tidy up and draw.</p></details>
@@ -214,7 +214,7 @@ Total <span class="n">&lt;-</span> <span class="k">o.Total</span>
 
   <footer>
     <div class="wrap">
-      <p>Relwire is a project by MindContact di Luttino Roberto · VAT IT10699860010</p>
+      <p>Dabaflow is a project by MindContact di Luttino Roberto · VAT IT10699860010</p>
       <p>No cookies, no tracking. Fonts and images served from here.</p>
       <p><a href="#privacy-form">Privacy</a></p>
     </div>
