@@ -34,7 +34,7 @@ if [ "$update" -eq 0 ] && [ "$before" != "$after" ]; then
   exit 1
 fi
 
-if grep -rqE 'mailto:|[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.(it|net|com|org|io|app|cloud)\b' site --include=*.html; then
+if grep -rqE 'mailto:|[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.(it|net|com|org|io|app|dev|cloud)\b' site --include=*.html; then
   echo "email address found in the pages" >&2
   exit 1
 fi
