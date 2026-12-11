@@ -99,6 +99,7 @@
         "Importa",
         [
           "Incolli le CREATE TABLE di un database che esiste e ne ottieni il testo.",
+          "Legge anche uno schema Prisma, le entità di Entity Framework Core, DBML e Mermaid: gli stessi formati che scrive.",
           "Legge i dump di PostgreSQL, MySQL, SQL Server e SQLite, viste comprese.",
           "Quello che il linguaggio non sa dire te lo elenca, invece di perderlo.",
           "Chi scrive già così i suoi schemi può continuare: la sintassi dei campi è quella che conosce."
@@ -268,6 +269,7 @@
         "Import",
         [
           "Paste the CREATE TABLEs of a database that exists and get its text.",
+          "It also reads a Prisma schema, Entity Framework Core entities, DBML and Mermaid: the same formats it writes.",
           "It reads dumps of PostgreSQL, MySQL, SQL Server and SQLite, views included.",
           "What the language cannot say is listed for you, not lost.",
           "Who already writes schemas this way can go on: the field syntax is the one they know."
