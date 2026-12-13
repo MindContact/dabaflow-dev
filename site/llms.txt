@@ -1,8 +1,8 @@
 # Dabaflow
 
-> Dabaflow è uno strumento web per progettare database dal testo: si scrivono tabelle, campi, relazioni e viste una riga per volta e dal testo escono il diagramma entità-relazioni, il dizionario dei dati, l’SQL che crea lo schema e quello di migrazione per PostgreSQL, MySQL e MariaDB, SQL Server e SQLite.
+> Dabaflow è uno strumento web per progettare database dal testo: si scrivono tabelle, campi, relazioni e viste una riga per volta e dal testo escono il diagramma entità-relazioni, il dizionario dei dati, l’SQL che crea lo schema e quello di migrazione per PostgreSQL, MySQL e MariaDB, SQL Server e SQLite. Un assistente AI si collega con il protocollo MCP e lavora sugli stessi schemi.
 
-Dabaflow is a web tool for designing databases from text: you write tables, fields, relationships and views one line at a time and the text gives the entity-relationship diagram, the data dictionary, the SQL that creates the schema and the migration SQL for PostgreSQL, MySQL and MariaDB, SQL Server and SQLite.
+Dabaflow is a web tool for designing databases from text: you write tables, fields, relationships and views one line at a time and the text gives the entity-relationship diagram, the data dictionary, the SQL that creates the schema and the migration SQL for PostgreSQL, MySQL and MariaDB, SQL Server and SQLite. An AI assistant connects through the MCP protocol and works on the same schemas.
 
 Gli avvisi di Dabaflow sono indicativi e l’SQL generato va letto e provato prima di eseguirlo su un database, soprattutto se contiene dati: Dabaflow non sostituisce la progettazione della base di dati né la verifica delle migrazioni.
 
@@ -21,6 +21,7 @@ Gli avvisi di Dabaflow sono indicativi e l’SQL generato va letto e provato pri
 - Devo installare qualcosa? No. Si usa dal browser, su computer e tablet; chi vuole la installa come app.
 - Come aggiorno un database che esiste già? Salvi lo schema, lo modifichi e chiedi la migrazione: ottieni l’SQL che porta il database dalla versione salvata al testo attuale, per PostgreSQL, MySQL e MariaDB, SQL Server e SQLite. Una tabella o un campo che cambiano nome vengono eliminati e ricreati: se contengono dati, rinominali a mano nell’SQL.
 - Dove finisce il testo che scrivo? Nel tuo browser finché non salvi. Gli schemi salvati stanno nello spazio di lavoro del tuo account, con cartelle e versioni.
+- Posso usarlo con il mio assistente AI? Sì. Dabaflow ha un server MCP: colleghi Claude, Cursor o un altro client MCP con un token personale creato dal tuo account, e l’assistente scrive, controlla, importa e salva gli schemi, e ne ricava SQL e migrazioni. Agisce con il tuo ruolo, nel tuo spazio di lavoro.
 
 ## Optional
 

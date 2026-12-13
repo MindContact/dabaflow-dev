@@ -35,6 +35,7 @@ ICONS = {
     "file": "M7 3h7l4 4v14H7zM14 3v4h4M10 12h5M10 16h5",
     "send": "M4 12 20 4l-5 16-3.5-6.5zM11.5 13.5 20 4",
     "folder": "M3 7h6l2 2h10v10H3zM3 11h18",
+    "spark": "M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2z",
 }
 
 # Where the site is published: every absolute address (canonical, share image, sitemap, llms.txt) starts here.

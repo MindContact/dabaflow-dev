@@ -1,8 +1,8 @@
 # Dabaflow
 
-> Dabaflow è uno strumento web per progettare database dal testo: si scrivono tabelle, campi, relazioni e viste una riga per volta e dal testo escono il diagramma entità-relazioni, il dizionario dei dati, l’SQL che crea lo schema e quello di migrazione per PostgreSQL, MySQL e MariaDB, SQL Server e SQLite.
+> Dabaflow è uno strumento web per progettare database dal testo: si scrivono tabelle, campi, relazioni e viste una riga per volta e dal testo escono il diagramma entità-relazioni, il dizionario dei dati, l’SQL che crea lo schema e quello di migrazione per PostgreSQL, MySQL e MariaDB, SQL Server e SQLite. Un assistente AI si collega con il protocollo MCP e lavora sugli stessi schemi.
 
-Dabaflow is a web tool for designing databases from text: you write tables, fields, relationships and views one line at a time and the text gives the entity-relationship diagram, the data dictionary, the SQL that creates the schema and the migration SQL for PostgreSQL, MySQL and MariaDB, SQL Server and SQLite.
+Dabaflow is a web tool for designing databases from text: you write tables, fields, relationships and views one line at a time and the text gives the entity-relationship diagram, the data dictionary, the SQL that creates the schema and the migration SQL for PostgreSQL, MySQL and MariaDB, SQL Server and SQLite. An AI assistant connects through the MCP protocol and works on the same schemas.
 
 Gli avvisi di Dabaflow sono indicativi e l’SQL generato va letto e provato prima di eseguirlo su un database, soprattutto se contiene dati: Dabaflow non sostituisce la progettazione della base di dati né la verifica delle migrazioni.
 
@@ -56,6 +56,14 @@ Gli avvisi di Dabaflow sono indicativi e l’SQL generato va letto e provato pri
 - Uno spazio di lavoro condiviso con i colleghi, con ruoli diversi.
 - Una cartella di esempi realistici da cui partire: e-commerce, CRM, fatturazione, helpdesk, prenotazioni.
 
+### Collega
+
+- Il tuo assistente AI (Claude, Cursor e gli altri client MCP) lavora sugli schemi insieme a te.
+- Legge la guida al linguaggio, scrive lo schema e lo corregge finché gli avvisi spariscono.
+- Parte da un database che esiste: SQL, Prisma, Entity Framework Core, DBML o Mermaid.
+- L’SQL e le migrazioni che ti dà sono quelli generati da Dabaflow, non scritti a mano dal modello.
+- Salva fra i tuoi schemi con il tuo ruolo; si collega con un token personale che crei e ritiri dall’account.
+
 ## Lo strumento disegna. Lo schema è tuo.
 
 Gli avvisi di Dabaflow sono indicativi e l’SQL generato va letto e provato prima di eseguirlo su un database, soprattutto se contiene dati: Dabaflow non sostituisce la progettazione della base di dati né la verifica delle migrazioni.
@@ -93,6 +101,10 @@ Salvi lo schema, lo modifichi e chiedi la migrazione: ottieni l’SQL che porta 
 ### Dove finisce il testo che scrivo?
 
 Nel tuo browser finché non salvi. Gli schemi salvati stanno nello spazio di lavoro del tuo account, con cartelle e versioni.
+
+### Posso usarlo con il mio assistente AI?
+
+Sì. Dabaflow ha un server MCP: colleghi Claude, Cursor o un altro client MCP con un token personale creato dal tuo account, e l’assistente scrive, controlla, importa e salva gli schemi, e ne ricava SQL e migrazioni. Agisce con il tuo ruolo, nel tuo spazio di lavoro.
 
 ## From text to database in three moves
 
@@ -144,6 +156,14 @@ Nel tuo browser finché non salvi. Gli schemi salvati stanno nello spazio di lav
 - A workspace shared with colleagues, with different roles.
 - A folder of realistic examples to start from: e-commerce, CRM, invoicing, helpdesk, bookings.
 
+### Connect
+
+- Your AI assistant (Claude, Cursor and the other MCP clients) works on schemas with you.
+- It reads the guide to the language, writes the schema and corrects it until the notices are gone.
+- It starts from a database that exists: SQL, Prisma, Entity Framework Core, DBML or Mermaid.
+- The SQL and the migrations it gives you are the ones Dabaflow generates, not written by hand by the model.
+- It saves among your diagrams with your role; it connects with a personal token you make and withdraw from your account.
+
 ## The tool draws. The schema is yours.
 
 The notices of Dabaflow are indicative and the generated SQL is to be read and tried before it is run on a database, above all one that holds data: Dabaflow replaces neither the design of the database nor the verification of migrations.
@@ -181,3 +201,7 @@ Save the diagram, change it and ask for the migration: you get the SQL that take
 ### Where does the text I write go?
 
 It stays in your browser until you save. Saved diagrams are in the workspace of your account, with folders and versions.
+
+### Can I use it with my AI assistant?
+
+Yes. Dabaflow has an MCP server: connect Claude, Cursor or another MCP client with a personal token made from your account, and the assistant writes, checks, imports and saves schemas, and gets SQL and migrations from them. It acts with your role, in your workspace.
