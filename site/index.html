@@ -58,6 +58,7 @@
         <a href="#video">Video</a>
         <a href="#how">Come funziona</a>
         <a href="#features">Funzioni</a>
+        <a href="#plans">Prezzi</a>
         <a href="#contact">Contatti</a>
       </nav>
       <p class="lang"><strong>IT</strong><a href="en/" hreflang="en" lang="en">EN</a></p>
@@ -128,7 +129,7 @@ Total <span class="n">&lt;-</span> <span class="k">o.Total</span>
           <article class="offer-card founders" data-offer-part="founders" hidden>
             <p class="offer-tag">Fondatori</p>
             <h3 data-offer-text="{freeMonths} mesi gratis, poi {discountPercent}% di sconto per sempre"></h3>
-            <p data-offer-text="Per i primi {seats} che confermano l’account: schemi illimitati e tutte le funzionalità."></p>
+            <p data-offer-text="Per i primi {seats} che confermano l’account: tutte le funzionalità."></p>
             <div class="seats">
               <div class="seats-bar" aria-hidden="true"><i data-offer-bar></i></div>
               <p data-offer-text="Restano {left} posti su {seats}"></p>
@@ -142,7 +143,7 @@ Total <span class="n">&lt;-</span> <span class="k">o.Total</span>
           </article>
         </div>
         <!-- About the months earned by inviting: said only once invitations have started. -->
-        <p class="caution" data-offer-if="active" hidden>I mesi gratis si contano da quando il servizio diventa a pagamento.</p>
+        <p class="caution" data-offer-if="active" hidden>I mesi gratis si contano dal giorno in cui ti abboni.</p>
       </div>
     </section>
 
@@ -181,6 +182,21 @@ Total <span class="n">&lt;-</span> <span class="k">o.Total</span>
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h6l2 2h10v10H3zM3 11h18"/></svg><h3>Organizza</h3><ul><li>Schemi salvati in cartelle, con stato, note e ricerca.</li><li>Versioni a ogni salvataggio, da confrontare e riprendere.</li><li>Modelli da cui partire e blocchi di tabelle da riusare.</li><li>Uno spazio di lavoro condiviso con i colleghi, con ruoli diversi.</li><li>Una cartella di esempi realistici da cui partire: e-commerce, CRM, fatturazione, helpdesk, prenotazioni.</li></ul></li>
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2z"/></svg><h3>Collega</h3><ul><li>Il tuo assistente AI (Claude, Cursor e gli altri client MCP) lavora sugli schemi insieme a te.</li><li>Legge la guida al linguaggio, scrive lo schema e lo corregge finché gli avvisi spariscono.</li><li>Parte da un database che esiste: SQL, Prisma, Entity Framework Core, DBML o Mermaid.</li><li>L’SQL e le migrazioni che ti dà sono quelli generati da Dabaflow, non scritti a mano dal modello.</li><li>Salva fra i tuoi schemi con il tuo ruolo; si collega con un token personale che crei e ritiri dall’account.</li></ul></li>
         </ul>
+      </div>
+    </section>
+
+    <!-- The figures are copy, in texts.json: the app sells at the prices Stripe holds, which must say the same. -->
+    <section id="plans">
+      <div class="wrap">
+        <h2>Tre piani, tutte le funzioni</h2>
+        <p class="sub">Cambia solo quanti schemi salvi e quante persone lavorano con te. Prezzi al netto dell’IVA.</p>
+        <div class="plans">
+          <article class="plan-card" data-plan-sold><p class="offer-tag">Sketch</p><h3>9 € <small>al mese</small></h3><p>oppure 90 € all’anno</p><ul><li>Fino a 10 schemi</li><li>Una persona</li><li>Tutte le funzioni</li></ul><p class="actions"><a class="button ghost" href="#contact" data-app-link data-app-path="signup">Prova 7 giorni</a></p><p class="plan-wait" data-plan-wait hidden>In vendita quando i posti fondatore sono finiti. <a href="#offer">Adesso c’è l’offerta fondatori</a>.</p></article>
+          <article class="plan-card main" data-plan-sold><p class="offer-tag">Blueprint</p><h3>19 € <small>al mese</small></h3><p>oppure 190 € all’anno</p><ul><li>Fino a 100 schemi</li><li>Fino a 5 persone</li><li>Tutte le funzioni</li></ul><p class="actions"><a class="button" href="#contact" data-app-link data-app-path="signup">Prova 7 giorni</a></p><p class="plan-wait" data-plan-wait hidden>In vendita quando i posti fondatore sono finiti. <a href="#offer">Adesso c’è l’offerta fondatori</a>.</p></article>
+          <article class="plan-card"><p class="offer-tag">Atlas</p><h3>Su misura</h3><p>per aziende e team con più progetti</p><ul><li>Schemi senza limite</li><li>Persone senza limite</li><li>Condizioni e fattura concordate</li></ul><p class="actions"><a class="button ghost" href="#contact">Scrivimi</a></p></article>
+        </div>
+        <p class="caution">Ti registri e provi Sketch per 7 giorni, senza carta. Sketch e Blueprint li compri sulla pagina di Stripe, che vende e fattura: rinnovo automatico, disdetta quando vuoi. Se il piano scade lo spazio di lavoro resta in sola lettura: apri i tuoi schemi e scarichi diagrammi e SQL.</p>
+        <p class="caution">Hai partita IVA italiana e preferisci la fattura elettronica? Scrivimi: ti fatturo io.</p>
       </div>
     </section>
 

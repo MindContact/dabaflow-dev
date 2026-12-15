@@ -33,13 +33,13 @@
     "offer_sub": "Per chi arriva adesso, mentre {name} cresce.",
     "offer_founders_tag": "Fondatori",
     "offer_founders_title": "{freeMonths} mesi gratis, poi {discountPercent}% di sconto per sempre",
-    "offer_founders_text": "Per i primi {seats} che confermano l’account: schemi illimitati e tutte le funzionalità.",
+    "offer_founders_text": "Per i primi {seats} che confermano l’account: tutte le funzionalità.",
     "offer_seats": "Restano {left} posti su {seats}",
     "offer_cta": "Prendi il tuo posto",
     "offer_referral_tag": "Porta un collega",
     "offer_referral_title": "{months} mesi gratis a testa",
     "offer_referral_text": "Quando ti registri ricevi un collegamento da girare ai colleghi. Per ognuno che conferma l’account, {months} mesi in più a te e a lui, fino a {maxMonths} mesi.",
-    "offer_note": "I mesi gratis si contano da quando il servizio diventa a pagamento.",
+    "offer_note": "I mesi gratis si contano dal giorno in cui ti abboni.",
     "how_h2": "Dal testo al database in tre mosse",
     "how_sub": "Niente riquadri da trascinare per cominciare, niente linee da raddrizzare.",
     "steps": [
@@ -182,7 +182,56 @@
     "nav_video": "Video",
     "video_h2": "Guardalo in quaranta secondi",
     "video_sub": "Lo schema di un negozio scritto riga per riga: il diagramma che cresce, una tabella trascinata, il dizionario dei dati e l’SQL per tre database.",
-    "video_label": "Video: {name} in quaranta secondi"
+    "video_label": "Video: {name} in quaranta secondi",
+    "nav_plans": "Prezzi",
+    "plans_h2": "Tre piani, tutte le funzioni",
+    "plans_sub": "Cambia solo quanti schemi salvi e quante persone lavorano con te. Prezzi al netto dell’IVA.",
+    "plans": [
+      {
+        "name": "Sketch",
+        "price": "9 €",
+        "per": "al mese",
+        "alt": "oppure 90 € all’anno",
+        "items": [
+          "Fino a 10 schemi",
+          "Una persona",
+          "Tutte le funzioni"
+        ],
+        "cta": "Prova 7 giorni",
+        "to": "signup"
+      },
+      {
+        "name": "Blueprint",
+        "price": "19 €",
+        "per": "al mese",
+        "alt": "oppure 190 € all’anno",
+        "items": [
+          "Fino a 100 schemi",
+          "Fino a 5 persone",
+          "Tutte le funzioni"
+        ],
+        "cta": "Prova 7 giorni",
+        "to": "signup",
+        "main": true
+      },
+      {
+        "name": "Atlas",
+        "price": "Su misura",
+        "per": "",
+        "alt": "per aziende e team con più progetti",
+        "items": [
+          "Schemi senza limite",
+          "Persone senza limite",
+          "Condizioni e fattura concordate"
+        ],
+        "cta": "Scrivimi",
+        "to": "contact"
+      }
+    ],
+    "plans_note": "Ti registri e provi Sketch per 7 giorni, senza carta. Sketch e Blueprint li compri sulla pagina di Stripe, che vende e fattura: rinnovo automatico, disdetta quando vuoi. Se il piano scade lo spazio di lavoro resta in sola lettura: apri i tuoi schemi e scarichi diagrammi e SQL.",
+    "plans_direct": "Hai partita IVA italiana e preferisci la fattura elettronica? Scrivimi: ti fatturo io.",
+    "plans_wait": "In vendita quando i posti fondatore sono finiti.",
+    "plans_wait_link": "Adesso c’è l’offerta fondatori"
   },
   "en": {
     "title": "{name} — Write the tables: diagram and SQL come from the text",
@@ -218,13 +267,13 @@
     "offer_sub": "For who joins now, while {name} grows.",
     "offer_founders_tag": "Founders",
     "offer_founders_title": "{freeMonths} months free, then {discountPercent}% off for good",
-    "offer_founders_text": "For the first {seats} who confirm their account: unlimited diagrams and every feature.",
+    "offer_founders_text": "For the first {seats} who confirm their account: every feature.",
     "offer_seats": "{left} of {seats} seats left",
     "offer_cta": "Take your seat",
     "offer_referral_tag": "Bring a colleague",
     "offer_referral_title": "{months} months free each",
     "offer_referral_text": "When you sign up you get a link to pass on to colleagues. For each one who confirms an account, {months} more months for you and for them, up to {maxMonths} months.",
-    "offer_note": "The free months count from when the service becomes a paid one.",
+    "offer_note": "The free months count from the day you subscribe.",
     "how_h2": "From text to database in three moves",
     "how_sub": "No boxes to drag to get started, no lines to straighten.",
     "steps": [
@@ -367,6 +416,55 @@
     "nav_video": "Video",
     "video_h2": "Watch it in forty seconds",
     "video_sub": "The schema of a shop written line by line: the diagram growing, a table dragged, the data dictionary and the SQL for three databases. Captions in Italian.",
-    "video_label": "Video: {name} in forty seconds"
+    "video_label": "Video: {name} in forty seconds",
+    "nav_plans": "Pricing",
+    "plans_h2": "Three plans, every feature",
+    "plans_sub": "Only how many diagrams you save and how many people work with you changes. Prices exclude VAT.",
+    "plans": [
+      {
+        "name": "Sketch",
+        "price": "€9",
+        "per": "a month",
+        "alt": "or €90 a year",
+        "items": [
+          "Up to 10 diagrams",
+          "One person",
+          "Every feature"
+        ],
+        "cta": "Try it for 7 days",
+        "to": "signup"
+      },
+      {
+        "name": "Blueprint",
+        "price": "€19",
+        "per": "a month",
+        "alt": "or €190 a year",
+        "items": [
+          "Up to 100 diagrams",
+          "Up to 5 people",
+          "Every feature"
+        ],
+        "cta": "Try it for 7 days",
+        "to": "signup",
+        "main": true
+      },
+      {
+        "name": "Atlas",
+        "price": "Tailored",
+        "per": "",
+        "alt": "for companies and teams with several projects",
+        "items": [
+          "No limit on diagrams",
+          "No limit on people",
+          "Terms and invoice agreed with you"
+        ],
+        "cta": "Write to me",
+        "to": "contact"
+      }
+    ],
+    "plans_note": "You sign up and try Sketch for 7 days, no card asked. Sketch and Blueprint are bought on Stripe’s page, which sells and invoices: automatic renewal, cancel whenever you like. If the plan runs out the workspace stays read-only: you open your diagrams and download pictures and SQL.",
+    "plans_direct": "Italian VAT number and you would rather have an electronic invoice? Write to me: I invoice you myself.",
+    "plans_wait": "On sale once the founder seats are all taken.",
+    "plans_wait_link": "Right now there is the founders’ offer"
   }
 }

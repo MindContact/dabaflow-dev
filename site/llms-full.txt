@@ -64,6 +64,18 @@ Gli avvisi di Dabaflow sono indicativi e l’SQL generato va letto e provato pri
 - L’SQL e le migrazioni che ti dà sono quelli generati da Dabaflow, non scritti a mano dal modello.
 - Salva fra i tuoi schemi con il tuo ruolo; si collega con un token personale che crei e ritiri dall’account.
 
+## Tre piani, tutte le funzioni
+
+Cambia solo quanti schemi salvi e quante persone lavorano con te. Prezzi al netto dell’IVA.
+
+- Sketch: 9 € al mese oppure 90 € all’anno. Fino a 10 schemi; Una persona; Tutte le funzioni.
+- Blueprint: 19 € al mese oppure 190 € all’anno. Fino a 100 schemi; Fino a 5 persone; Tutte le funzioni.
+- Atlas: Su misura per aziende e team con più progetti. Schemi senza limite; Persone senza limite; Condizioni e fattura concordate.
+
+Ti registri e provi Sketch per 7 giorni, senza carta. Sketch e Blueprint li compri sulla pagina di Stripe, che vende e fattura: rinnovo automatico, disdetta quando vuoi. Se il piano scade lo spazio di lavoro resta in sola lettura: apri i tuoi schemi e scarichi diagrammi e SQL.
+
+Hai partita IVA italiana e preferisci la fattura elettronica? Scrivimi: ti fatturo io.
+
 ## Lo strumento disegna. Lo schema è tuo.
 
 Gli avvisi di Dabaflow sono indicativi e l’SQL generato va letto e provato prima di eseguirlo su un database, soprattutto se contiene dati: Dabaflow non sostituisce la progettazione della base di dati né la verifica delle migrazioni.
@@ -163,6 +175,18 @@ Sì. Dabaflow ha un server MCP: colleghi Claude, Cursor o un altro client MCP co
 - It starts from a database that exists: SQL, Prisma, Entity Framework Core, DBML or Mermaid.
 - The SQL and the migrations it gives you are the ones Dabaflow generates, not written by hand by the model.
 - It saves among your diagrams with your role; it connects with a personal token you make and withdraw from your account.
+
+## Three plans, every feature
+
+Only how many diagrams you save and how many people work with you changes. Prices exclude VAT.
+
+- Sketch: €9 a month or €90 a year. Up to 10 diagrams; One person; Every feature.
+- Blueprint: €19 a month or €190 a year. Up to 100 diagrams; Up to 5 people; Every feature.
+- Atlas: Tailored for companies and teams with several projects. No limit on diagrams; No limit on people; Terms and invoice agreed with you.
+
+You sign up and try Sketch for 7 days, no card asked. Sketch and Blueprint are bought on Stripe’s page, which sells and invoices: automatic renewal, cancel whenever you like. If the plan runs out the workspace stays read-only: you open your diagrams and download pictures and SQL.
+
+Italian VAT number and you would rather have an electronic invoice? Write to me: I invoice you myself.
 
 ## The tool draws. The schema is yours.
 
