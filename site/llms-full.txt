@@ -54,7 +54,7 @@ Gli avvisi di Dabaflow sono indicativi e l’SQL generato va letto e provato pri
 - Versioni a ogni salvataggio, da confrontare e riprendere.
 - Modelli da cui partire e blocchi di tabelle da riusare.
 - Uno spazio di lavoro condiviso con i colleghi, con ruoli diversi.
-- Una cartella di esempi realistici da cui partire: e-commerce, CRM, fatturazione, helpdesk, prenotazioni.
+- Esempi realistici da guardare in anteprima e da cui partire: e-commerce, CRM, fatturazione, helpdesk, prenotazioni.
 
 ### Collega
 
@@ -166,7 +166,7 @@ Sì. Dabaflow ha un server MCP: colleghi Claude, Cursor o un altro client MCP co
 - A version at every save, to compare and to take back.
 - Templates to start from and blocks of tables to reuse.
 - A workspace shared with colleagues, with different roles.
-- A folder of realistic examples to start from: e-commerce, CRM, invoicing, helpdesk, bookings.
+- Realistic examples to preview and start from: e-commerce, CRM, invoicing, helpdesk, bookings.
 
 ### Connect
 
